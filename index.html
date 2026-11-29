@@ -3,40 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JDE Tecnologia · Consultoria em desenvolvimento e integração de sistemas</title>
-<meta name="description" content="Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle. PL/SQL, APEX, ORDS e APIs REST">
+<title>JDE Tecnologia · Consultoria Oracle, integrações e o app VaptPet</title>
+<meta name="description" content="JDE Tecnologia: consultoria em desenvolvimento e integração de sistemas em Oracle (PL/SQL, APEX, ORDS, APIs REST). Também somos criadores do VaptPet, o app de agenda para banho e tosa. Londrina, PR.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jdetecnologia.com.br/">
 <link rel="icon" href="favicon-transparente.svg" type="image/svg+xml">
-<link rel="shortcut icon" href="icone-transp-32.png" type="image/png">
 <link rel="icon" href="icone-transp-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="icone-transp-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="icone-transp-512.png" sizes="512x512" type="image/png">
 <link rel="apple-touch-icon" href="icone-transp-192.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="google-site-verification" content="google-site-verification=f7X6F-cG_WGA443IJOn-kSyIVKjv3qjt_ozpDQ-CTX8">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JDE Tecnologia">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://jdetecnologia.com.br/">
-<meta property="og:title" content="JDE Tecnologia · Consultoria em desenvolvimento e integração de sistemas">
-<meta property="og:description" content="Seu sistema legado não precisa ser jogado fora. Integração, documentação e camadas de integrações entre sistemas.">
+<meta property="og:title" content="JDE Tecnologia · Consultoria Oracle, integrações e VaptPet">
+<meta property="og:description" content="Seu sistema legado não precisa ser jogado fora. Integração, documentação e camadas entre sistemas.">
 <meta property="og:image" content="https://jdetecnologia.com.br/og-image.png">
-<meta property="og:image:secure_url" content="https://jdetecnologia.com.br/og-image.png">
-<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logotipo da JDE Tecnologia">
-
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JDE Tecnologia — desenvolvimento e integração de sistemas">
-<meta name="twitter:description" content="Seu sistema legado não precisa ser jogado fora. Integração, documentação e camadas de integrações entre sistemas.">
+<meta name="twitter:title" content="JDE Tecnologia · integração de sistemas e VaptPet">
+<meta name="twitter:description" content="Seu sistema legado não precisa ser jogado fora.">
 <meta name="twitter:image" content="https://jdetecnologia.com.br/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFCHZHEJ7S"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -44,9 +41,10 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-GFCHZHEJ7S');
 </script>
+
 <script>
 (function(){
-  var t;
+  var t = null;
   try{ t = localStorage.getItem('jde-tema'); }catch(e){}
   if(t !== 'dark' && t !== 'light'){
     t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
@@ -54,354 +52,517 @@ gtag('config', 'G-GFCHZHEJ7S');
   document.documentElement.setAttribute('data-tema', t);
 })();
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jdetecnologia.com.br/#organizacao",
+      "name": "JDE Tecnologia",
+      "url": "https://jdetecnologia.com.br/",
+      "logo": "https://jdetecnologia.com.br/icone-transp-512.png",
+      "email": "contato@jdetecnologia.com.br",
+      "telephone": "+55 43 99951-1143",
+      "description": "Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle, e criadora do VaptPet.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Londrina",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/jdetecnologia",
+        "https://www.instagram.com/jdetecnologia",
+        "https://www.tiktok.com/@jdetecnologia",
+        "https://www.facebook.com/jdetecnologia",
+        "https://www.threads.com/@jdetecnologia"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jdetecnologia.com.br/#site",
+      "url": "https://jdetecnologia.com.br/",
+      "name": "JDE Tecnologia",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://jdetecnologia.com.br/#organizacao" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "VaptPet",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "App para banho e tosa: agenda, acompanhamento de cada pet, aviso ao tutor pelo WhatsApp e cobrança com Pix.",
+      "url": "https://vaptpet.com.br/",
+      "publisher": { "@id": "https://jdetecnologia.com.br/#organizacao" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL",
+        "description": "30 dias grátis no piloto"
+      }
+    }
+  ]
+}
+</script>
+
 <style>
 :root{
   --fundo:#FFFFFF;
-  --fundo-alt:#F6F8FB;
+  --fundo-alt:#F5F7FB;
   --superficie:#0F172A;
+  --superficie-2:#111C33;
   --titulo:#0F172A;
   --texto:#475569;
+  --texto-suave:#64748B;
   --linha:#E2E8F0;
   --azul:#3B82F6;
-  --no-a:#60A5FA;
-  --no-b:#8B5CF6;
-  --hub:#3B82F6;
+  --azul-forte:#2563EB;
+  --azul-claro:#60A5FA;
+  --violeta:#8B5CF6;
   --btn-bg:#0F172A;
   --btn-fg:#FFFFFF;
-  --btn-hover:#3B82F6;
-  --header-bg:rgba(255,255,255,.92);
-  --sombra-borda:transparent;
+  --btn-hover:#2563EB;
+  --header-bg:rgba(255,255,255,.86);
+  --sombra:0 1px 2px rgba(15,23,42,.04),0 8px 24px -12px rgba(15,23,42,.12);
+  --raio:16px;
 }
 html[data-tema="dark"]{
   --fundo:#0B1220;
-  --fundo-alt:#0F172A;
+  --fundo-alt:#0E1729;
   --superficie:#0F172A;
+  --superficie-2:#111C33;
   --titulo:#F1F5F9;
   --texto:#94A3B8;
+  --texto-suave:#7C8AA3;
   --linha:#1E293B;
   --azul:#60A5FA;
-  --no-a:#93C5FD;
-  --no-b:#A78BFA;
-  --hub:#60A5FA;
+  --azul-forte:#93C5FD;
+  --azul-claro:#93C5FD;
+  --violeta:#A78BFA;
   --btn-bg:#60A5FA;
   --btn-fg:#0B1220;
   --btn-hover:#93C5FD;
-  --header-bg:rgba(11,18,32,.92);
-  --sombra-borda:#1E293B;
+  --header-bg:rgba(11,18,32,.86);
+  --sombra:0 1px 2px rgba(0,0,0,.4),0 12px 32px -14px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--fundo);color-scheme:light}
 html[data-tema="dark"]{color-scheme:dark}
-.pagina{background:var(--fundo);color:var(--texto);min-height:100vh;display:flow-root}
 body{
-  background:var(--fundo);
-  color:var(--texto);
-  font-family:'DM Mono',ui-monospace,monospace;
-  font-weight:300;
-  font-size:15px;
-  line-height:1.75;
-  -webkit-font-smoothing:antialiased;
+  background:var(--fundo);color:var(--texto);
+  font-family:'DM Mono',ui-monospace,monospace;font-weight:300;font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
-h1,h2,h3{font-family:Syne,sans-serif;color:var(--titulo);letter-spacing:-0.02em;line-height:1.08}
+h1,h2,h3{font-family:Syne,sans-serif;color:var(--titulo);letter-spacing:-0.02em;line-height:1.1}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--azul);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px;border-radius:4px}
+img,svg{display:block;max-width:100%}
 
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;position:relative}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--azul);font-weight:500;margin-bottom:16px;display:inline-block}
+.titulo{font-size:clamp(28px,3.4vw,40px);font-weight:700;max-width:24ch;margin-bottom:16px}
+.intro{max-width:56ch;font-size:16px;margin-bottom:52px}
 
-header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
-.acoes{display:flex;align-items:center;gap:12px}
-.marca{display:flex;align-items:center;gap:14px;text-decoration:none}
-.marca svg{width:38px;height:38px;flex:none}
-.marca .nome{font-family:Syne,sans-serif;font-weight:700;font-size:23px;color:var(--titulo);letter-spacing:-0.5px;line-height:1}
-.marca .desc{font-size:9.5px;letter-spacing:3px;color:var(--texto);font-weight:500;line-height:1;margin-top:4px}
+/* ---------- cabeçalho ---------- */
+header{position:sticky;top:0;z-index:30;background:var(--header-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.marca svg{width:36px;height:36px}
+.marca .nome{font-family:Syne,sans-serif;font-weight:700;font-size:22px;color:var(--titulo);letter-spacing:-0.5px;line-height:1}
+.marca .desc{font-size:9px;letter-spacing:3px;color:var(--texto);font-weight:500;line-height:1;margin-top:5px}
 .marca .desc i{color:var(--azul);font-style:normal}
-
-.no-a{fill:var(--no-a)}
-.no-b{fill:var(--no-b)}
-.hub{fill:var(--hub)}
-.fio{stroke:var(--hub)}
-
-.btn{
-  display:inline-block;background:var(--btn-bg);color:var(--btn-fg);text-decoration:none;
-  font-family:'DM Mono',monospace;font-weight:500;font-size:14px;
-  padding:13px 24px;border-radius:6px;border:1px solid var(--btn-bg);
-  transition:background .18s ease,border-color .18s ease;
-}
-.btn:hover{background:var(--btn-hover);border-color:var(--btn-hover);color:var(--btn-fg)}
-.bar .btn{padding:10px 18px;font-size:13px}
-
-.tema{
-  background:transparent;border:1px solid var(--linha);border-radius:6px;
-  width:38px;height:38px;display:grid;place-items:center;cursor:pointer;color:var(--texto);
-  transition:border-color .18s ease,color .18s ease;
-}
+.nav{display:flex;align-items:center;gap:28px;font-size:13px}
+.nav a{text-decoration:none;color:var(--texto);transition:color .18s}
+.nav a:hover{color:var(--titulo)}
+.acoes{display:flex;align-items:center;gap:10px}
+.tema{background:transparent;border:1px solid var(--linha);border-radius:10px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;color:var(--texto);transition:border-color .18s,color .18s}
 .tema:hover{border-color:var(--azul);color:var(--azul)}
 .tema svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .icone-sol{display:none}
-.icone-lua{display:block}
 html[data-tema="dark"] .icone-lua{display:none}
 html[data-tema="dark"] .icone-sol{display:block}
 
-.hero{padding:88px 0 96px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;max-width:13ch}
-.hero p{margin:28px 0 0;font-size:16px;max-width:46ch;line-height:1.8}
-.grafico{width:100%;height:auto}
-
-.traco{height:1px;background:var(--linha)}
-
-section{padding:84px 0}
-.titulo{font-size:clamp(25px,3vw,34px);font-weight:700;max-width:22ch;margin-bottom:14px}
-.intro{max-width:52ch;margin-bottom:48px}
-
-.servico{display:grid;grid-template-columns:280px 1fr;gap:40px;padding:34px 0;border-top:1px solid var(--linha)}
-.servico:last-of-type{border-bottom:1px solid var(--linha)}
-.servico h3{font-size:22px;font-weight:700}
-.servico p{max-width:58ch}
-
-.sinais{background:var(--fundo-alt)}
-.lista-sinais{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:44px}
-.sinal{border-left:2px solid var(--azul);padding-left:20px}
-.sinal h3{font-size:19px;font-weight:600;margin-bottom:12px;line-height:1.25}
-.sinal p{font-size:14px}
-
-.stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
-.chip{border:1px solid var(--linha);border-radius:5px;padding:7px 14px;font-size:13px;font-weight:400;color:var(--titulo)}
-
-.fechamento{
-  background:var(--superficie);color:#94A3B8;border:1px solid var(--sombra-borda);
-  border-radius:14px;padding:66px 48px;margin:0 0 96px;text-align:center;
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--btn-bg);color:var(--btn-fg);text-decoration:none;cursor:pointer;
+  font-family:'DM Mono',monospace;font-weight:500;font-size:14px;letter-spacing:.2px;
+  padding:14px 24px;border-radius:12px;border:1px solid var(--btn-bg);
+  transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
 }
+.btn:hover{background:var(--btn-hover);border-color:var(--btn-hover);color:var(--btn-fg);transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(37,99,235,.7)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-ghost{background:transparent;color:var(--titulo);border-color:var(--linha)}
+.btn-ghost:hover{background:transparent;border-color:var(--azul);color:var(--azul);box-shadow:none}
+.bar .btn{padding:10px 18px;font-size:13px;border-radius:10px}
 
-.modal{display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;background:rgba(15,23,42,.5);backdrop-filter:blur(4px)}
-.modal.aberto{display:flex;align-items:center;justify-content:center}
-.modal-conteudo{background:var(--fundo);border-radius:12px;border:1px solid var(--linha);padding:48px 32px;width:90%;max-width:420px;position:relative;box-shadow:0 20px 25px -5px rgba(0,0,0,.1)}
-.modal-titulo{font-family:Syne,sans-serif;font-size:28px;font-weight:700;margin-bottom:12px;color:var(--titulo)}
-.modal-desc{font-size:15px;color:var(--texto);margin-bottom:32px;line-height:1.6}
-.modal-fechar{position:absolute;top:16px;right:16px;width:32px;height:32px;border:none;background:transparent;cursor:pointer;color:var(--texto);font-size:20px;display:flex;align-items:center;justify-content:center;transition:color .2s}
-.modal-fechar:hover{color:var(--azul)}
-.form-grupo{margin-bottom:16px}
-.form-label{display:block;font-size:13px;font-weight:500;margin-bottom:6px;color:var(--titulo)}
-input[type="text"],input[type="email"],textarea{width:100%;padding:10px 12px;border:1px solid var(--linha);border-radius:6px;font-family:DM Mono,monospace;font-size:14px;background:var(--fundo);color:var(--titulo);transition:border-color .2s}
-input[type="text"]:focus,input[type="email"]:focus,textarea:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(59,130,246,.1)}
-textarea{resize:vertical;min-height:100px}
-.form-aviso{font-size:12px;color:var(--texto);margin-bottom:20px;line-height:1.5}
-html[data-tema="dark"] .modal{background:rgba(11,18,32,.7)}
-
-.form-sucesso{display:none;text-align:center;padding:32px 24px;color:var(--titulo)}
-.form-sucesso.ativo{display:block}
-.form-sucesso-icon{font-size:48px;margin-bottom:16px}
-.form-sucesso-titulo{font-family:Syne,sans-serif;font-size:20px;font-weight:700;margin-bottom:8px}
-.form-sucesso-desc{font-size:14px;color:var(--texto);margin-bottom:24px}
-
-@media(max-width:520px){.modal-conteudo{width:95%;padding:36px 20px}.modal-titulo{font-size:22px}}
-
-.social{
-  background:transparent;border:1px solid var(--linha);border-radius:6px;
-  width:38px;height:38px;display:grid;place-items:center;cursor:pointer;color:var(--texto);
-  text-decoration:none;transition:border-color .18s ease,color .18s ease;
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:88px 0 104px}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto -10%;height:120%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 15% 20%,rgba(59,130,246,.16),transparent 55%),
+    radial-gradient(ellipse at 85% 80%,rgba(139,92,246,.14),transparent 55%);
 }
-.social:hover{border-color:var(--azul);color:var(--azul)}
-.social svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.fechamento h2{color:#FFFFFF;font-size:clamp(27px,3.4vw,38px);font-weight:700;max-width:20ch;margin:0 auto 20px}
-.fechamento p{max-width:44ch;margin:0 auto}
-.fechamento .btn{background:#FFFFFF;color:#0F172A;border-color:#FFFFFF}
-.fechamento .btn:hover{background:#60A5FA;border-color:#60A5FA;color:#0F172A}
-html[data-tema="dark"] .fechamento .btn{background:#60A5FA;color:#0F172A;border-color:#60A5FA}
-html[data-tema="dark"] .fechamento .btn:hover{background:#93C5FD;border-color:#93C5FD;color:#0F172A}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--texto);border:1px solid var(--linha);border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:26px;background:var(--fundo)}
+.selo b{background:var(--azul);color:#fff;border-radius:999px;padding:2px 9px;font-weight:500;font-size:11px;letter-spacing:.5px}
+html[data-tema="dark"] .selo b{color:#0B1220}
+.hero h1{font-size:clamp(38px,5vw,62px);font-weight:800;max-width:14ch;letter-spacing:-0.03em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--azul),var(--violeta));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin:26px 0 36px;font-size:16px;max-width:46ch;line-height:1.8}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.grafico{width:100%;height:auto;max-width:480px;margin-left:auto}
 
-footer{border-top:1px solid var(--linha);padding:44px 0 56px}
-.rodape{display:flex;flex-direction:column;align-items:center;gap:8px;justify-content:center;font-size:13px;text-align:center}
-.rodape a{text-decoration:none;border-bottom:1px solid var(--linha)}
-.rodape a:hover{border-color:var(--azul);color:var(--titulo)}
-
-.linha-anim{stroke-dasharray:230;stroke-dashoffset:230;animation:traca .9s cubic-bezier(.4,0,.2,1) forwards}
-.no-anim{opacity:0;animation:aparece .45s ease forwards}
+.linha-anim{stroke-dasharray:230;stroke-dashoffset:230;animation:traca 1s cubic-bezier(.4,0,.2,1) forwards}
+.no-anim{opacity:0;animation:aparece .5s ease forwards}
+.pulso{opacity:0}
+.respira{transform-origin:200px 160px;animation:respira 2.6s ease-in-out 2.7s infinite}
 @keyframes traca{to{stroke-dashoffset:0}}
 @keyframes aparece{to{opacity:1}}
-.respira{transform-origin:200px 160px;animation:respira 2.6s ease-in-out 2.65s infinite}
-@keyframes respira{0%,70%,100%{transform:scale(1)}82%{transform:scale(1.13)}}
+@keyframes respira{0%,70%,100%{transform:scale(1)}82%{transform:scale(1.12)}}
 @media (prefers-reduced-motion:reduce){
-  .pulso{display:none}
-  .respira{animation:none}
   .linha-anim{animation:none;stroke-dashoffset:0}
   .no-anim{animation:none;opacity:1}
+  .respira{animation:none}
   html{scroll-behavior:auto}
 }
 
-@media (max-width:860px){
-  .hero{grid-template-columns:1fr;gap:40px;padding:56px 0 64px}
-  .grafico{max-width:360px}
-  .servico{grid-template-columns:1fr;gap:12px;padding:28px 0}
-  .lista-sinais{grid-template-columns:1fr;gap:28px}
-  section{padding:60px 0}
-  .fechamento{padding:52px 26px;margin-bottom:64px}
-  .bar .btn{padding:9px 15px;font-size:12px}
+/* ---------- serviços ---------- */
+.servicos{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{
+  background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);padding:30px;box-shadow:var(--sombra);
+  transition:transform .22s ease,border-color .22s ease;
 }
-@media (max-width:420px){
-  .marca .nome{font-size:20px}
+.card:hover{transform:translateY(-3px);border-color:var(--azul)}
+.card .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(59,130,246,.10);color:var(--azul);margin-bottom:20px}
+.card .ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px;font-weight:700;margin-bottom:10px}
+.card p{font-size:14px;line-height:1.75}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{font-size:12px;border:1px solid var(--linha);border-radius:7px;padding:4px 10px;color:var(--titulo);background:var(--fundo-alt)}
+
+/* ---------- VaptPet ---------- */
+.vapt{background:var(--superficie);color:#94A3B8;overflow:hidden}
+.vapt::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 90% 0%,rgba(139,92,246,.22),transparent 50%),radial-gradient(ellipse at 0% 100%,rgba(59,130,246,.18),transparent 50%)}
+.vapt .wrap{position:relative}
+.vapt .kicker{color:#93C5FD}
+.vapt .titulo{color:#F8FAFC}
+.vapt .intro{color:#94A3B8}
+.vapt-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.vapt-marca{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.vapt-marca .logo{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#8B5CF6,#3B82F6);display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(139,92,246,.6)}
+.vapt-marca .logo svg{width:32px;height:32px}
+.vapt-marca b{font-family:Nunito,Syne,sans-serif;font-size:30px;color:#F8FAFC;font-weight:800;letter-spacing:-0.5px;line-height:1}
+.vapt-marca span{display:block;font-size:12px;color:#93C5FD;letter-spacing:1px;margin-top:4px}
+.vapt h3.frase{font-family:Syne,sans-serif;font-size:clamp(24px,2.6vw,30px);color:#F8FAFC;font-weight:700;margin-bottom:18px;line-height:1.2}
+.vapt ul{list-style:none;display:grid;gap:14px;margin:26px 0 34px}
+.vapt li{display:flex;gap:12px;font-size:14px;color:#CBD5E1}
+.vapt li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:linear-gradient(135deg,#60A5FA,#A78BFA);box-shadow:0 0 12px rgba(96,165,250,.7)}
+.vapt .btn{background:#F8FAFC;color:#0F172A;border-color:#F8FAFC}
+.vapt .btn:hover{background:#93C5FD;border-color:#93C5FD;color:#0F172A}
+.vapt .btn-ghost{background:transparent;color:#F8FAFC;border-color:#334155}
+.vapt .btn-ghost:hover{background:transparent;border-color:#93C5FD;color:#93C5FD}
+.vapt .cta{gap:12px}
+.vapt-painel{background:var(--superficie-2);border:1px solid #1E293B;border-radius:22px;padding:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.vapt-painel .topo{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#64748B;margin-bottom:18px}
+.vapt-painel .dia{font-family:Syne,sans-serif;color:#F8FAFC;font-weight:700;font-size:16px}
+.agenda{display:grid;gap:10px}
+.item{display:flex;align-items:center;gap:14px;background:#0B1220;border:1px solid #1E293B;border-radius:14px;padding:14px 16px}
+.item .hora{font-size:13px;color:#93C5FD;width:50px;flex:none}
+.item .pet{flex:1;min-width:0}
+.item .pet b{display:block;color:#F1F5F9;font-weight:500;font-size:14px}
+.item .pet small{color:#64748B;font-size:12px}
+.status{font-size:11px;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.s-ok{background:rgba(34,197,94,.14);color:#86EFAC}
+.s-wa{background:rgba(37,211,102,.14);color:#86EFAC}
+.s-pix{background:rgba(139,92,246,.18);color:#C4B5FD}
+.zap{margin-top:16px;background:#0B1220;border:1px solid #1E293B;border-radius:14px;padding:14px 16px;font-size:13px;color:#CBD5E1;line-height:1.6}
+.zap small{display:block;color:#64748B;font-size:11px;letter-spacing:1px;margin-bottom:6px;text-transform:uppercase}
+.piloto{margin-top:18px;font-size:12px;color:#94A3B8;text-align:center}
+
+/* ---------- sinais ---------- */
+.sinais{background:var(--fundo-alt)}
+.lista-sinais{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sinal{background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);padding:28px;position:relative;overflow:hidden}
+.sinal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--azul),var(--violeta))}
+.sinal h3{font-size:18px;font-weight:600;margin-bottom:12px;line-height:1.3}
+.sinal p{font-size:14px}
+
+/* ---------- tecnologias ---------- */
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+.stack .chip{border:1px solid var(--linha);border-radius:8px;padding:8px 14px;font-size:13px;color:var(--titulo);background:var(--fundo);transition:border-color .18s,color .18s}
+.stack .chip:hover{border-color:var(--azul);color:var(--azul)}
+
+/* ---------- redes ---------- */
+.redes{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.rede{display:flex;flex-direction:column;gap:14px;padding:22px 20px;border:1px solid var(--linha);border-radius:var(--raio);text-decoration:none;background:var(--fundo);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.rede:hover{transform:translateY(-3px);border-color:var(--azul);box-shadow:var(--sombra)}
+.rede .rico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.rede .rico svg{width:20px;height:20px}
+.rede b{font-family:Syne,sans-serif;color:var(--titulo);font-size:16px;font-weight:700}
+.rede span{font-size:12.5px;color:var(--texto-suave);word-break:break-all}
+.r-li .rico{background:#0A66C2}
+.r-ig .rico{background:linear-gradient(135deg,#FEDA75 0%,#FA7E1E 25%,#D62976 55%,#962FBF 80%,#4F5BD5 100%)}
+.r-tt .rico{background:#010101}
+.r-tt .rico svg{filter:drop-shadow(-1px -1px 0 #25F4EE) drop-shadow(1px 1px 0 #FE2C55)}
+.r-fb .rico{background:#1877F2}
+.r-th .rico{background:#101010}
+.rede .rico svg path,.rede .rico svg{fill:#fff}
+.r-ig .rico svg{fill:none;stroke:#fff;stroke-width:2.2}
+
+/* ---------- formulário / fechamento ---------- */
+.fechamento{
+  background:var(--superficie);color:#94A3B8;border:1px solid var(--linha);border-radius:24px;
+  padding:72px 48px;text-align:center;position:relative;overflow:hidden;
+}
+.fechamento::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(59,130,246,.25),transparent 60%);pointer-events:none}
+.fechamento > *{position:relative}
+.fechamento h2{color:#FFFFFF;font-size:clamp(28px,3.4vw,40px);font-weight:700;max-width:20ch;margin:0 auto 18px}
+.fechamento p{max-width:48ch;margin:0 auto}
+.fechamento .btn{background:#FFFFFF;color:#0F172A;border-color:#FFFFFF;margin-top:30px}
+.fechamento .btn:hover{background:#93C5FD;border-color:#93C5FD;color:#0F172A}
+html[data-tema="dark"] .fechamento .btn{background:#60A5FA;color:#0F172A;border-color:#60A5FA}
+
+.modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(15,23,42,.55);backdrop-filter:blur(6px);padding:20px}
+.modal.aberto{display:flex;align-items:center;justify-content:center}
+.modal-conteudo{background:var(--fundo);border-radius:20px;border:1px solid var(--linha);padding:44px 34px;width:100%;max-width:440px;position:relative;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);max-height:calc(100vh - 40px);overflow:auto}
+.modal-titulo{font-family:Syne,sans-serif;font-size:28px;font-weight:700;margin-bottom:10px;color:var(--titulo)}
+.modal-desc{font-size:14px;color:var(--texto);margin-bottom:28px;line-height:1.7}
+.modal-fechar{position:absolute;top:14px;right:14px;width:36px;height:36px;border:none;background:transparent;cursor:pointer;color:var(--texto);font-size:20px;border-radius:10px;transition:color .2s,background .2s}
+.modal-fechar:hover{color:var(--azul);background:var(--fundo-alt)}
+.form-grupo{margin-bottom:16px}
+.form-label{display:block;font-size:13px;font-weight:500;margin-bottom:7px;color:var(--titulo)}
+.form-grupo input,.form-grupo textarea{width:100%;padding:12px 14px;border:1px solid var(--linha);border-radius:10px;font-family:'DM Mono',monospace;font-size:14px;background:var(--fundo);color:var(--titulo);transition:border-color .2s,box-shadow .2s}
+.form-grupo input:focus,.form-grupo textarea:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 4px rgba(59,130,246,.12)}
+.form-grupo textarea{resize:vertical;min-height:110px}
+.form-aviso{font-size:12px;color:var(--texto-suave);margin-bottom:22px;line-height:1.6}
+.form-erro{display:none;font-size:13px;color:#DC2626;background:rgba(220,38,38,.08);border-radius:10px;padding:10px 14px;margin-bottom:16px}
+.form-erro.ativo{display:block}
+.form-enviar{width:100%}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-sucesso{display:none;text-align:center;padding:24px 8px}
+.form-sucesso.ativo{display:block}
+.form-sucesso .ok{width:64px;height:64px;border-radius:50%;background:rgba(34,197,94,.14);color:#16A34A;display:grid;place-items:center;margin:0 auto 20px;font-size:28px}
+.form-sucesso h3{font-family:Syne,sans-serif;font-size:22px;font-weight:700;margin-bottom:8px}
+.form-sucesso p{font-size:14px;color:var(--texto)}
+.esconder{display:none}
+
+/* ---------- rodapé ---------- */
+footer{border-top:1px solid var(--linha);padding:56px 0 48px;background:var(--fundo)}
+.rodape{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.rodape h4{font-family:Syne,sans-serif;color:var(--titulo);font-size:14px;font-weight:700;margin-bottom:14px;letter-spacing:.2px}
+.rodape p,.rodape a{font-size:13px;color:var(--texto);text-decoration:none;display:block;margin-bottom:8px;transition:color .18s}
+.rodape a:hover{color:var(--azul)}
+.rodape .sobre{max-width:38ch}
+.rodape .copy{grid-column:1/-1;border-top:1px solid var(--linha);padding-top:24px;font-size:12px;color:var(--texto-suave);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1024px){
+  .redes{grid-template-columns:repeat(3,1fr)}
+  .vapt-grid{grid-template-columns:1fr;gap:44px}
+}
+@media (max-width:900px){
+  section{padding:72px 0}
+  .nav{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .grafico{margin:0 auto;max-width:380px}
+  .servicos{grid-template-columns:1fr}
+  .lista-sinais{grid-template-columns:1fr}
+  .fechamento{padding:56px 26px}
+  .rodape{grid-template-columns:1fr 1fr}
+  .rodape .sobre{grid-column:1/-1}
+}
+@media (max-width:560px){
   .wrap{padding:0 20px}
-  .acoes{gap:8px}
+  .hero{padding:56px 0 72px}
+  .redes{grid-template-columns:1fr 1fr}
+  .rodape{grid-template-columns:1fr}
+  .marca .nome{font-size:19px}
+  .bar .btn{padding:9px 14px;font-size:12px}
+  .modal-conteudo{padding:36px 22px}
+  .cta .btn{width:100%}
 }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "JDE Tecnologia",
-  "description": "Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle",
-  "url": "https://jdetecnologia.com.br",
-  "logo": "https://jdetecnologia.com.br/jde-logo-horizontal.png",
-  "image": "https://jdetecnologia.com.br/og-image.png",
-  "telephone": "+55 11 98131-3834",
-  "email": "contato@jdetecnologia.com.br",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Londrina",
-    "addressLocality": "Londrina",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
-  },
-  "areaServed": "BR",
-  "sameAs": [
-    "https://instagram.com/jdetecnologia"
-  ],
-  "priceRange": "$$",
-  "knowsLanguage": ["pt-BR"]
-}
-</script>
 </head>
 <body>
-<div class="pagina">
+<div class="pagina" id="topo">
 
 <header>
   <div class="wrap bar">
     <a class="marca" href="#topo" aria-label="JDE Tecnologia, início">
       <svg viewBox="0 0 56 56" aria-hidden="true">
-        <path class="fio" d="M15 12 L37 25" fill="none" stroke-width="3.5" stroke-linecap="round"/>
-        <path class="fio" d="M15 44 L37 31" fill="none" stroke-width="3.5" stroke-linecap="round"/>
-        <circle class="no-a" cx="10" cy="10" r="6"/>
-        <circle class="no-b" cx="10" cy="46" r="6"/>
-        <circle class="hub" cx="44" cy="28" r="8"/>
+        <path d="M15 12 L37 25" fill="none" stroke="var(--azul)" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M15 44 L37 31" fill="none" stroke="var(--violeta)" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="10" cy="10" r="6" fill="var(--azul-claro)"/>
+        <circle cx="10" cy="46" r="6" fill="var(--violeta)"/>
+        <circle cx="44" cy="28" r="8" fill="var(--azul)"/>
       </svg>
       <span>
         <span class="nome">JDE</span>
         <span class="desc"><i>_</i>TECNOLOGIA</span>
       </span>
     </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#vaptpet">VaptPet</a>
+      <a href="#redes">Redes</a>
+    </nav>
     <div class="acoes">
       <button class="tema" id="tema" type="button" aria-label="Alternar tema claro e escuro">
         <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
         <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
       </button>
-      <a class="social" href="mailto:contato@jdetecnologia.com.br" aria-label="Enviar e-mail">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 6l-8 6-8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <a class="social" href="https://instagram.com/jdetecnologia" target="_blank" rel="noopener" aria-label="Instagram @jdetecnologia">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4c0 3.2-2.6 5.8-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2M7 12c0 2.8 2.2 5 5 5s5-2.2 5-5-2.2-5-5-5-5 2.2-5 5m11-6.5c0 .8.7 1.5 1.5 1.5S21 6.3 21 5.5 20.3 4 19.5 4 18 4.7 18 5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <button class="btn" onclick="abrirFormularioLimpo()" type="button" style="border:none;background:var(--btn-bg);color:var(--btn-fg);cursor:pointer;">Contato</button>
+      <button class="btn" data-abrir-form type="button">Contato</button>
     </div>
   </div>
 </header>
 
-<main id="topo">
+<main>
 
-<div class="wrap">
-  <div class="hero">
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="wrap hero-grid">
     <div>
-      <h1>Seu sistema legado não precisa ser jogado fora.</h1>
-      <p>Precisa de integração bem feita, documentação e camadas de integrações entre sistemas.</p>
+      <span class="selo"><b>NOVO</b> VaptPet: app para banho e tosa</span>
+      <h1>Seu sistema legado <em>não precisa</em> ser jogado fora.</h1>
+      <p class="lead">Integração bem feita, documentação e uma camada entre sistemas que deixa o fluxo visível e fácil de manter. Oracle, APEX, ORDS e APIs REST.</p>
+      <div class="cta">
+        <button class="btn" data-abrir-form type="button">
+          Falar com a JDE
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <a class="btn btn-ghost" href="#vaptpet">Conhecer o VaptPet</a>
+      </div>
     </div>
-    <svg class="grafico" viewBox="0 0 400 320" role="img" aria-label="Três sistemas conectados a um ponto central que distribui para outros dois">
-      <path class="linha-anim" style="animation-delay:.05s;stroke:var(--no-a)" d="M40 60 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.15s;stroke:var(--hub)" d="M40 160 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.25s;stroke:var(--no-b)" d="M40 260 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.5s;stroke:var(--hub)" d="M200 160 L340 100" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.58s;stroke:var(--hub)" d="M200 160 L340 220" fill="none" stroke-width="4" stroke-linecap="round"/>
 
-      <circle class="pulso hub" r="4.5" opacity="0">
+    <svg class="grafico" viewBox="0 0 400 320" role="img" aria-label="Três sistemas conectados a um ponto central que distribui para outros dois">
+      <path class="linha-anim" style="animation-delay:.05s;stroke:var(--azul-claro)" d="M40 60 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <path class="linha-anim" style="animation-delay:.15s;stroke:var(--azul)" d="M40 160 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <path class="linha-anim" style="animation-delay:.25s;stroke:var(--violeta)" d="M40 260 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <path class="linha-anim" style="animation-delay:.5s;stroke:var(--azul)" d="M200 160 L340 100" fill="none" stroke-width="4" stroke-linecap="round"/>
+      <path class="linha-anim" style="animation-delay:.58s;stroke:var(--azul)" d="M200 160 L340 220" fill="none" stroke-width="4" stroke-linecap="round"/>
+
+      <circle r="4.5" fill="var(--azul)" class="pulso">
         <animateMotion path="M40 60 L200 160" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
       </circle>
-      <circle class="pulso hub" r="4.5" opacity="0">
+      <circle r="4.5" fill="var(--azul)" class="pulso">
         <animateMotion path="M40 160 L200 160" dur="2.6s" begin="1.75s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="1.75s" repeatCount="indefinite"/>
       </circle>
-      <circle class="pulso no-b" r="4.5" opacity="0">
+      <circle r="4.5" fill="var(--violeta)" class="pulso">
         <animateMotion path="M40 260 L200 160" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
       </circle>
-      <circle class="pulso hub" r="4.5" opacity="0">
+      <circle r="4.5" fill="var(--azul)" class="pulso">
         <animateMotion path="M200 160 L340 100" dur="2.6s" begin="2.9s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="2.9s" repeatCount="indefinite"/>
       </circle>
-      <circle class="pulso no-b" r="4.5" opacity="0">
+      <circle r="4.5" fill="var(--violeta)" class="pulso">
         <animateMotion path="M200 160 L340 220" dur="2.6s" begin="3.35s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="3.35s" repeatCount="indefinite"/>
       </circle>
 
-      <circle class="pulso hub" cx="200" cy="160" r="16" fill="none" stroke-width="2" opacity="0" style="stroke:var(--hub);fill:none">
+      <circle cx="200" cy="160" r="16" fill="none" stroke="var(--azul)" stroke-width="2" opacity="0">
         <animate attributeName="r" values="17;33" dur="2.6s" begin="2.65s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values=".45;0" dur="2.6s" begin="2.65s" repeatCount="indefinite"/>
       </circle>
 
-      <circle class="no-anim no-a" style="animation-delay:.05s" cx="40" cy="60" r="9"/>
-      <circle class="no-anim hub" style="animation-delay:.15s" cx="40" cy="160" r="9"/>
-      <circle class="no-anim no-b" style="animation-delay:.25s" cx="40" cy="260" r="9"/>
-      <circle class="no-anim hub respira" style="animation-delay:.42s" cx="200" cy="160" r="17"/>
-      <circle class="no-anim no-a" style="animation-delay:.78s" cx="340" cy="100" r="9"/>
-      <circle class="no-anim no-b" style="animation-delay:.86s" cx="340" cy="220" r="9"/>
+      <circle class="no-anim" style="animation-delay:.05s;fill:var(--azul-claro)" cx="40" cy="60" r="9"/>
+      <circle class="no-anim" style="animation-delay:.15s;fill:var(--azul)" cx="40" cy="160" r="9"/>
+      <circle class="no-anim" style="animation-delay:.25s;fill:var(--violeta)" cx="40" cy="260" r="9"/>
+      <circle class="no-anim respira" style="animation-delay:.42s;fill:var(--azul)" cx="200" cy="160" r="17"/>
+      <circle class="no-anim" style="animation-delay:.78s;fill:var(--azul-claro)" cx="340" cy="100" r="9"/>
+      <circle class="no-anim" style="animation-delay:.86s;fill:var(--violeta)" cx="340" cy="220" r="9"/>
     </svg>
   </div>
 </div>
 
+<!-- ============ SERVIÇOS ============ -->
 <section id="servicos">
   <div class="wrap">
-    <h2 class="titulo">O que fazemos</h2>
-    <p class="intro">Transformamos desafios operacionais em tecnologia robusta. Garantimos a engenharia por trás do seu negócio para você crescer com estabilidade e continuidade.</p>
+    <span class="kicker">O que fazemos</span>
+    <h2 class="titulo">Engenharia por trás do seu negócio</h2>
+    <p class="intro">Transformamos desafios operacionais em tecnologia robusta. Cuidamos da engenharia para você crescer com estabilidade e continuidade.</p>
 
-    <div class="servico">
-      <h3>Como Construímos</h3>
-      <p>Da tela que o seu cliente ou colaborador utiliza diariamente aos processos mais complexos nos bastidores. Criamos e sustentamos software com arquitetura limpa, código padronizado e documentação clara, garantindo fácil manutenção e uma excelente experiência de uso.</p>
-    </div>
-    <div class="servico">
-      <h3>Integrações entre sistemas</h3>
-      <p>Camada de integração desenhada para durar: com log, retentativa, tratamento de erro e contrato definido entre as pontas.</p>
-    </div>
-    <div class="servico">
-      <h3>Modernização de legado</h3>
-      <p>Substituição de motores de integração antigos por interfaces documentadas, em etapas, sem interromper a operação nem reescrever o que funciona.</p>
-    </div>
-    <div class="servico">
-      <h3>Sustentação e DevOps</h3>
-      <p>Esteira de CI/CD em Azure DevOps, versionamento de objetos de banco, controle de ambientes e suporte contínuo depois da entrega.</p>
-    </div>
-
-    <div class="stack" aria-label="Tecnologias">
-      <span class="chip">Oracle Database</span>
-      <span class="chip">PostgreeSQL</span>
-      <span class="chip">MYSQL</span>
-      <span class="chip">Microsoft SQL Server</span>
-      <span class="chip">SQL e PL/SQL</span>
-      <span class="chip">Oracle APEX</span>
-      <span class="chip">ORDS</span>
-      <span class="chip">API REST</span>
-      <span class="chip">JSON</span>
-      <span class="chip">XML</span>
-      <span class="chip">Oracle Forms e Reports</span>
-      <span class="chip">Azure DevOps</span>
-      <span class="chip">Git</span>
+    <div class="servicos">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+        <h3>Oracle e PL/SQL</h3>
+        <p>Desenvolvimento e sustentação de pacotes, procedures e rotinas de banco com código padronizado e documentado.</p>
+        <div class="tags"><span class="tag">PL/SQL</span><span class="tag">APEX</span><span class="tag">ORDS</span><span class="tag">Forms e Reports</span></div>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6H5v12h4M15 6h4v12h-4M9 12h6"/></svg></div>
+        <h3>Integrações entre sistemas</h3>
+        <p>Camada de integração desenhada para durar: log, reprocessamento, tratamento de erro e contrato definido entre as pontas.</p>
+        <div class="tags"><span class="tag">API REST</span><span class="tag">JSON</span><span class="tag">XML</span></div>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Modernização de legado</h3>
+        <p>Substituímos motores antigos por interfaces documentadas, em etapas, sem interromper a operação nem reescrever o que já funciona.</p>
+        <div class="tags"><span class="tag">Migração por etapas</span><span class="tag">Documentação</span></div>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></div>
+        <h3>Sustentação e DevOps</h3>
+        <p>Esteira de CI/CD, versionamento de objetos de banco, controle de ambientes e suporte contínuo depois da entrega.</p>
+        <div class="tags"><span class="tag">Azure DevOps</span><span class="tag">Git</span></div>
+      </article>
     </div>
   </div>
 </section>
 
-<div class="traco"></div>
+<!-- ============ VAPTPET ============ -->
+<section id="vaptpet" class="vapt">
+  <div class="wrap vapt-grid">
+    <div>
+      <span class="kicker">Produto JDE</span>
+      <div class="vapt-marca">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19c-3 0-5-2-5-4.5 0-2 1.5-3 2.5-4.5M16 12c1 0 2.5 1 2.5 3 0 2.5-2 4.5-5 4.5"/><circle cx="6" cy="8" r="1.6" fill="#fff"/><circle cx="10" cy="5" r="1.6" fill="#fff"/><circle cx="14" cy="5" r="1.6" fill="#fff"/><circle cx="18" cy="8" r="1.6" fill="#fff"/></svg>
+        </div>
+        <div><b>VaptPet</b><span>O APP DO SEU BANHO E TOSA</span></div>
+      </div>
+      <h3 class="frase">Agenda, atendimento e WhatsApp no mesmo lugar.</h3>
+      <p>Cadastro com 3 campos, cada pet acompanhado do agendamento à entrega, tutor avisado no WhatsApp e Pix na hora. Com o nome e o logo do seu pet shop.</p>
+      <ul>
+        <li>Mensagens prontas para confirmar horário e avisar que o pet está pronto</li>
+        <li>Cobrança com QR Code Pix, dinheiro ou cartão</li>
+        <li>Nome do tutor, pet, serviço e horário já preenchidos</li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="https://vaptpet.com.br/" target="_blank" rel="noopener">
+          Conhecer o VaptPet
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="https://forms.gle/SfnMGTae2GZNxTL28" target="_blank" rel="noopener">Ganhar 30 dias grátis</a>
+      </div>
+    </div>
 
+    <div class="vapt-painel" aria-hidden="true">
+      <div class="topo"><span class="dia">Hoje · agenda</span><span>3 atendimentos</span></div>
+      <div class="agenda">
+        <div class="item"><span class="hora">08:30</span><div class="pet"><b>Thor · banho + tosa</b><small>Tutora: Carla</small></div><span class="status s-wa">WhatsApp</span></div>
+        <div class="item"><span class="hora">10:00</span><div class="pet"><b>Mel · banho</b><small>Tutor: Rafael</small></div><span class="status s-ok">Pronto</span></div>
+        <div class="item"><span class="hora">14:30</span><div class="pet"><b>Bob · tosa higiênica</b><small>Tutora: Ana</small></div><span class="status s-pix">Pix</span></div>
+      </div>
+      <div class="zap"><small>Mensagem pronta</small>Olá Carla! Lembrando do banho + tosa higiênica do Thor em 28/11 às 08:30. Confirma? 🐾</div>
+      <p class="piloto">Piloto com profissionais de Londrina e região · 30 dias grátis</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SINAIS ============ -->
 <section class="sinais">
   <div class="wrap">
-    <h2 class="titulo">Quando faz sentido chamar</h2>
-    <p class="intro">Os três cenários que mais aparecem, e o que costuma estar por trás de cada um.</p>
+    <span class="kicker">Quando faz sentido chamar</span>
+    <h2 class="titulo">Os cenários que mais aparecem</h2>
+    <p class="intro">E o que costuma estar por trás de cada um.</p>
     <div class="lista-sinais">
       <div class="sinal">
         <h3>A integração quebra e ninguém sabe onde</h3>
@@ -413,104 +574,272 @@ footer{border-top:1px solid var(--linha);padding:44px 0 56px}
       </div>
       <div class="sinal">
         <h3>O fornecedor mudou a API</h3>
-        <p>Quando a integração está grudada na regra de negócio, qualquer mudança externa para o processo. Uma camada no meio resolve.</p>
+        <p>Quando a integração está grudada na regra de negócio, qualquer mudança externa afeta o processo. Uma camada no meio resolve.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="wrap">
-  <div class="fechamento">
-    <h2>Conte o que está travando</h2>
-    <p>Uma conversa curta costuma ser suficiente para saber se dá para ajudar e por onde começar.</p>
-    <button class="btn" onclick="abrirFormularioLimpo()" type="button" style="border:none;cursor:pointer;margin-top:24px;margin-bottom:0">Enviar mensagem</button>
+<!-- ============ TECNOLOGIAS ============ -->
+<section>
+  <div class="wrap">
+    <span class="kicker">Tecnologias</span>
+    <h2 class="titulo">Do banco de dados à API</h2>
+    <p class="intro">Trabalhamos com o que a sua operação já usa e com o que faz sentido para o próximo passo.</p>
+    <div class="stack" aria-label="Tecnologias">
+      <span class="chip">Oracle Database</span>
+      <span class="chip">SQL e PL/SQL</span>
+      <span class="chip">Oracle APEX</span>
+      <span class="chip">ORDS</span>
+      <span class="chip">Oracle Forms e Reports</span>
+      <span class="chip">API REST</span>
+      <span class="chip">JSON</span>
+      <span class="chip">XML</span>
+      <span class="chip">PostgreSQL</span>
+      <span class="chip">MySQL</span>
+      <span class="chip">Microsoft SQL Server</span>
+      <span class="chip">Azure DevOps</span>
+      <span class="chip">Git</span>
+    </div>
   </div>
-</div>
+</section>
+
+<!-- ============ REDES ============ -->
+<section id="redes" class="sinais">
+  <div class="wrap">
+    <span class="kicker">Redes</span>
+    <h2 class="titulo">Acompanhe a JDE</h2>
+    <p class="intro">Dicas de integração, bastidores de projetos e novidades do VaptPet.</p>
+    <div class="redes">
+      <a class="rede r-li" href="https://www.linkedin.com/company/jdetecnologia" target="_blank" rel="noopener" aria-label="LinkedIn: JDE Tecnologia (abre em nova aba)">
+        <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></span>
+        <b>LinkedIn</b><span>@jdetecnologia</span>
+      </a>
+      <a class="rede r-ig" href="https://www.instagram.com/jdetecnologia" target="_blank" rel="noopener" aria-label="Instagram: @jdetecnologia (abre em nova aba)">
+        <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/></g><circle cx="17.6" cy="6.4" r="1.35" fill="#fff"/></svg></span>
+        <b>Instagram</b><span>@jdetecnologia</span>
+      </a>
+      <a class="rede r-tt" href="https://www.tiktok.com/@jdetecnologia" target="_blank" rel="noopener" aria-label="TikTok: @jdetecnologia (abre em nova aba)">
+        <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07Z"/></svg></span>
+        <b>TikTok</b><span>@jdetecnologia</span>
+      </a>
+      <a class="rede r-fb" href="https://www.facebook.com/jdetecnologia" target="_blank" rel="noopener" aria-label="Facebook: @jdetecnologia (abre em nova aba)">
+        <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"/></svg></span>
+        <b>Facebook</b><span>@jdetecnologia</span>
+      </a>
+      <a class="rede r-th" href="https://www.threads.com/@jdetecnologia" target="_blank" rel="noopener" aria-label="Threads: @jdetecnologia (abre em nova aba)">
+        <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" d="M19.6 7.6C18.2 4.4 15.5 2.6 12 2.6 6.6 2.6 3.4 6.3 3.4 12s3.2 9.4 8.6 9.4c4.3 0 7.4-2.4 7.4-5.9 0-3.2-2.6-5-6.1-4.7-2.6.2-4.2 1.6-4.1 3.3.1 1.6 1.6 2.6 3.5 2.5 2.7-.2 4-2.2 3.9-6.2-.1-2.6-1.6-4.4-4.4-4.4-1.8 0-3.2.7-4 2"/></svg></span>
+        <b>Threads</b><span>@jdetecnologia</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FECHAMENTO ============ -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="fechamento">
+      <h2>Conte o que está travando</h2>
+      <p>Uma conversa curta costuma ser suficiente para saber se dá para ajudar e por onde começar.</p>
+      <button class="btn" data-abrir-form type="button">
+        Enviar mensagem
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
 
 </main>
 
 <footer>
   <div class="wrap rodape">
-    <span>JDE Tecnologia  Consultoria em desenvolvimento e integração de sistemas</span>
+    <div class="sobre">
+      <a class="marca" href="#topo" aria-label="JDE Tecnologia, início" style="margin-bottom:14px">
+        <svg viewBox="0 0 56 56" aria-hidden="true" width="32" height="32">
+          <path d="M15 12 L37 25" fill="none" stroke="var(--azul)" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M15 44 L37 31" fill="none" stroke="var(--violeta)" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="10" cy="10" r="6" fill="var(--azul-claro)"/>
+          <circle cx="10" cy="46" r="6" fill="var(--violeta)"/>
+          <circle cx="44" cy="28" r="8" fill="var(--azul)"/>
+        </svg>
+        <span><span class="nome">JDE</span><span class="desc"><i>_</i>TECNOLOGIA</span></span>
+      </a>
+      <p>Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle. Seu sistema legado não precisa ser jogado fora.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="mailto:contato@jdetecnologia.com.br">contato@jdetecnologia.com.br</a>
+      <a href="https://wa.me/5543999511143?text=Ol%C3%A1%2C%20JDE%20Tecnologia!" target="_blank" rel="noopener">WhatsApp (43) 99951-1143</a>
+      <p>Londrina, PR · Brasil</p>
+    </div>
+    <div>
+      <h4>Redes e produto</h4>
+      <a href="https://www.linkedin.com/company/jdetecnologia" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/jdetecnologia" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@jdetecnologia" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/jdetecnologia" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.threads.com/@jdetecnologia" target="_blank" rel="noopener">Threads</a>
+      <a href="https://vaptpet.com.br/" target="_blank" rel="noopener">VaptPet</a>
+    </div>
+    <div class="copy">
+      <span>© 2026 JDE Tecnologia · Londrina, PR</span>
+      <span>jdetecnologia.com.br</span>
+    </div>
   </div>
 </footer>
 
-</div>
-
-<div id="modal-contato" class="modal">
+<!-- ============ MODAL DE CONTATO ============ -->
+<div id="modal-contato" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
   <div class="modal-conteudo">
-    <button class="modal-fechar" onclick="document.getElementById('modal-contato').classList.remove('aberto')" aria-label="Fechar formulário">✕</button>
-    <h2 class="modal-titulo">Vamos conversar</h2>
-    <p class="modal-desc">Conte um pouco sobre o projeto e entraremos em contato em breve.</p>
-      <div class="form-sucesso">
-        <div class="form-sucesso-icon">✓</div>
-        <h3 class="form-sucesso-titulo">Mensagem enviada!</h3>
-        <p class="form-sucesso-desc">Obrigado por entrar em contato. Retornaremos em breve.</p>
-      </div>
+    <button class="modal-fechar" type="button" data-fechar-form aria-label="Fechar formulário">✕</button>
 
-    <form id="formulario-contato" method="POST" action="https://formspree.io/f/mgaegnbo">
-      <div class="form-grupo">
-        <label class="form-label" for="nome">Seu nome</label>
-        <input type="text" id="nome" name="nome" required placeholder="João Silva">
-      </div>
-      <div class="form-grupo">
-        <label class="form-label" for="email">E-mail</label>
-        <input type="email" id="email" name="email" required placeholder="joao@empresa.com">
-      </div>
-      <div class="form-grupo">
-        <label class="form-label" for="empresa">Empresa</label>
-        <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa">
-      </div>
-      <div class="form-grupo">
-        <label class="form-label" for="mensagem">Mensagem</label>
-        <textarea id="mensagem" name="mensagem" required placeholder="O que está travando? Qual o desafio?"></textarea>
-      </div>
-      <p class="form-aviso">Seus dados são usados só para entrarmos em contato. Não compartilhamos com ninguém.</p>
-      <button type="submit" class="btn" style="width:100%">Enviar mensagem</button>
-    </form>
+    <div id="bloco-form">
+      <h2 class="modal-titulo" id="modal-titulo">Vamos conversar</h2>
+      <p class="modal-desc">Conte um pouco sobre o projeto e entraremos em contato em breve.</p>
+
+      <form id="formulario-contato" method="POST" action="https://formspree.io/f/mgaegnbo" novalidate>
+        <input type="hidden" name="_subject" value="Novo contato pelo site jdetecnologia.com.br">
+        <div class="hp" aria-hidden="true"><label>Não preencha <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="form-grupo">
+          <label class="form-label" for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" maxlength="100" required placeholder="João Silva">
+        </div>
+        <div class="form-grupo">
+          <label class="form-label" for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" maxlength="120" required placeholder="joao@empresa.com">
+        </div>
+        <div class="form-grupo">
+          <label class="form-label" for="empresa">Empresa</label>
+          <input type="text" id="empresa" name="empresa" autocomplete="organization" maxlength="150" placeholder="Nome da sua empresa">
+        </div>
+        <div class="form-grupo">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" maxlength="2000" required placeholder="O que está travando? Qual o desafio?"></textarea>
+        </div>
+
+        <p class="form-aviso">Seus dados são usados só para entrarmos em contato. Não compartilhamos com ninguém.</p>
+        <div class="form-erro" id="form-erro" role="alert"></div>
+        <button class="btn form-enviar" id="btn-enviar" type="submit">Enviar mensagem</button>
+      </form>
+    </div>
+
+    <div class="form-sucesso" id="form-sucesso" role="status">
+      <div class="ok" aria-hidden="true">✓</div>
+      <h3>Mensagem enviada!</h3>
+      <p>Obrigado por entrar em contato. Retornaremos em breve.</p>
+    </div>
   </div>
 </div>
 
+</div>
 
 <script>
-document.getElementById('tema').addEventListener('click', function(){
+(function(){
   var raiz = document.documentElement;
-  var novo = raiz.getAttribute('data-tema') === 'dark' ? 'light' : 'dark';
-  raiz.setAttribute('data-tema', novo);
-  try{ localStorage.setItem('jde-tema', novo); }catch(e){}
-});
-function abrirFormulario(){document.getElementById('modal-contato').classList.add('aberto')}
-// Removido: modal NÃO fecha ao clicar fora
-// document.getElementById('modal-contato').addEventListener('click',function(e){if(e.target===this)this.classList.remove('aberto')})
 
-document.getElementById('formulario-contato').addEventListener('submit', function(e){
-  e.preventDefault();
-  var formData = new FormData(this);
-  fetch(this.action, {method: 'POST', body: formData, headers: {'Accept': 'application/json'}})
-  .then(response => {
-    if(response.ok){
-      document.getElementById('formulario-contato').style.display = 'none';
-      document.querySelector('.form-sucesso').classList.add('ativo');
+  /* tema claro/escuro */
+  var btnTema = document.getElementById('tema');
+  btnTema.addEventListener('click', function(){
+    var novo = raiz.getAttribute('data-tema') === 'dark' ? 'light' : 'dark';
+    raiz.setAttribute('data-tema', novo);
+    try{ localStorage.setItem('jde-tema', novo); }catch(e){}
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal-contato');
+  var form = document.getElementById('formulario-contato');
+  var erro = document.getElementById('form-erro');
+  var btn = document.getElementById('btn-enviar');
+  var blocoForm = document.getElementById('bloco-form');
+  var sucesso = document.getElementById('form-sucesso');
+  var ultimoFoco = null;
+
+  function mostrarErro(msg){ erro.textContent = msg; erro.classList.add('ativo'); }
+  function limparErro(){ erro.textContent = ''; erro.classList.remove('ativo'); }
+
+  function abrir(){
+    ultimoFoco = document.activeElement;
+    form.reset();
+    limparErro();
+    blocoForm.style.display = 'block';
+    sucesso.classList.remove('ativo');
+    btn.disabled = false;
+    btn.textContent = 'Enviar mensagem';
+    modal.classList.add('aberto');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ document.getElementById('nome').focus(); }, 60);
+  }
+  function fechar(){
+    modal.classList.remove('aberto');
+    document.body.style.overflow = '';
+    if(ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
+  }
+
+  document.querySelectorAll('[data-abrir-form]').forEach(function(b){
+    b.addEventListener('click', abrir);
+  });
+  document.querySelector('[data-fechar-form]').addEventListener('click', fechar);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('aberto')) fechar();
+  });
+
+  /* validação simples e segura */
+  var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  var padraoPerigoso = /<script|javascript:|onerror=|onload=|<iframe/i;
+
+  function validar(){
+    var nome = form.nome.value.trim();
+    var email = form.email.value.trim();
+    var empresa = form.empresa.value.trim();
+    var mensagem = form.mensagem.value.trim();
+
+    if(!nome || !email || !mensagem) return 'Preencha nome, e-mail e mensagem.';
+    if(!emailOk.test(email)) return 'Informe um e-mail válido.';
+    if(padraoPerigoso.test(nome + email + empresa + mensagem)) return 'Algum campo contém conteúdo não permitido.';
+    return null;
+  }
+
+  /* envio para o Formspree sem recarregar a página */
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    limparErro();
+
+    var problema = validar();
+    if(problema){ mostrarErro(problema); return; }
+
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(function(r){
+      if(!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json().catch(function(){ return {}; });
+    })
+    .then(function(){
+      try{ gtag('event', 'generate_lead', { method: 'formulario_site' }); }catch(e){}
+      blocoForm.style.display = 'none';
+      sucesso.classList.add('ativo');
+      form.reset();
+      setTimeout(fechar, 2500);
       setTimeout(function(){
-        document.getElementById('modal-contato').classList.remove('aberto');
-        document.getElementById('formulario-contato').style.display = 'block';
-        document.querySelector('.form-sucesso').classList.remove('ativo');
-        document.getElementById('formulario-contato').reset();
-      }, 2500);
-    }
-  })
-  .catch(error => console.error('Erro:', error));
-});
-function abrirFormularioLimpo(){
-  document.getElementById('formulario-contato').reset();
-  document.getElementById('nome').value = '';
-  document.getElementById('email').value = '';
-  document.getElementById('empresa').value = '';
-  document.getElementById('mensagem').value = '';
-  document.getElementById('modal-contato').classList.add('aberto');
-}
-
+        blocoForm.style.display = 'block';
+        sucesso.classList.remove('ativo');
+        btn.disabled = false;
+        btn.textContent = 'Enviar mensagem';
+      }, 2700);
+    })
+    .catch(function(){
+      btn.disabled = false;
+      btn.textContent = 'Enviar mensagem';
+      mostrarErro('Não foi possível enviar agora. Tente de novo ou chame no WhatsApp (43) 99951-1143.');
+    });
+  });
+})();
 </script>
-
 </body>
 </html>
