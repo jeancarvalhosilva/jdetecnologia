@@ -32,7 +32,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Mono:wght@300;400;500&family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFCHZHEJ7S"></script>
 <script>
@@ -244,44 +244,47 @@ html[data-tema="dark"] .selo b{color:#0B1220}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .tag{font-size:12px;border:1px solid var(--linha);border-radius:7px;padding:4px 10px;color:var(--titulo);background:var(--fundo-alt)}
 
-/* ---------- VaptPet ---------- */
-.vapt{background:var(--superficie);color:#94A3B8;overflow:hidden}
-.vapt::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 90% 0%,rgba(139,92,246,.22),transparent 50%),radial-gradient(ellipse at 0% 100%,rgba(59,130,246,.18),transparent 50%)}
+/* ---------- VaptPet (identidade do app: turquesa #00B4C5, coral #FF6B4A, marinho #0F2942, Nunito + Inter) ---------- */
+.vapt{--vp-turq:#00B4C5;--vp-coral:#FF6B4A;--vp-marinho:#0F2942;--vp-marinho-2:#0B2236;--vp-linha:#1C3D5A;background:var(--vp-marinho);color:#A9BCCB;overflow:hidden}
+.vapt::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 90% 0%,rgba(0,180,197,.20),transparent 50%),radial-gradient(ellipse at 0% 100%,rgba(255,107,74,.12),transparent 50%)}
 .vapt .wrap{position:relative}
-.vapt .kicker{color:#93C5FD}
+.vapt .kicker{color:var(--vp-turq)}
 .vapt .titulo{color:#F8FAFC}
-.vapt .intro{color:#94A3B8}
+.vapt .intro{color:#A9BCCB}
+.vapt p{font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.7;letter-spacing:0}
 .vapt-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.vapt-marca{display:flex;align-items:center;gap:14px;margin-bottom:22px}
-.vapt-marca .logo{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#8B5CF6,#3B82F6);display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(139,92,246,.6)}
-.vapt-marca .logo svg{width:32px;height:32px}
-.vapt-marca b{font-family:Nunito,Syne,sans-serif;font-size:30px;color:#F8FAFC;font-weight:800;letter-spacing:-0.5px;line-height:1}
-.vapt-marca span{display:block;font-size:12px;color:#93C5FD;letter-spacing:1px;margin-top:4px}
-.vapt h3.frase{font-family:Syne,sans-serif;font-size:clamp(24px,2.6vw,30px);color:#F8FAFC;font-weight:700;margin-bottom:18px;line-height:1.2}
+.vapt-marca{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.vapt-marca .logo{width:64px;height:64px;border-radius:18px;background:var(--vp-marinho-2);border:1.5px solid rgba(0,180,197,.55);display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,180,197,.55)}
+.vapt-marca .logo img{width:46px;height:auto;display:block}
+.vapt-marca b{font-family:Nunito,sans-serif;font-size:34px;color:#F8FAFC;font-weight:700;letter-spacing:-0.3px;line-height:1}
+.vapt-marca b strong{font-weight:900;color:var(--vp-turq)}
+.vapt-marca span{display:block;font-size:12px;color:var(--vp-turq);letter-spacing:1px;margin-top:6px}
+.vapt h3.frase{font-family:Nunito,sans-serif;font-size:clamp(26px,2.8vw,32px);color:#F8FAFC;font-weight:900;margin-bottom:14px;line-height:1.2;letter-spacing:-0.2px}
+.vapt .slogan{display:inline-block;font-family:Nunito,sans-serif;font-weight:900;font-size:15px;color:var(--vp-coral);margin-bottom:14px}
 .vapt ul{list-style:none;display:grid;gap:14px;margin:26px 0 34px}
-.vapt li{display:flex;gap:12px;font-size:14px;color:#CBD5E1}
-.vapt li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:linear-gradient(135deg,#60A5FA,#A78BFA);box-shadow:0 0 12px rgba(96,165,250,.7)}
-.vapt .btn{background:#F8FAFC;color:#0F172A;border-color:#F8FAFC}
-.vapt .btn:hover{background:#93C5FD;border-color:#93C5FD;color:#0F172A}
-.vapt .btn-ghost{background:transparent;color:#F8FAFC;border-color:#334155}
-.vapt .btn-ghost:hover{background:transparent;border-color:#93C5FD;color:#93C5FD}
+.vapt li{display:flex;gap:12px;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.6;color:#D6E2EA}
+.vapt li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--vp-turq);box-shadow:0 0 12px rgba(0,180,197,.7)}
+.vapt .btn{background:var(--vp-coral);color:var(--vp-marinho);border-color:var(--vp-coral);font-family:Nunito,sans-serif;font-weight:800;letter-spacing:0}
+.vapt .btn:hover{background:#FF8466;border-color:#FF8466;color:var(--vp-marinho)}
+.vapt .btn-ghost{background:transparent;color:#F8FAFC;border-color:rgba(0,180,197,.5)}
+.vapt .btn-ghost:hover{background:transparent;border-color:var(--vp-turq);color:var(--vp-turq)}
 .vapt .cta{gap:12px}
-.vapt-painel{background:var(--superficie-2);border:1px solid #1E293B;border-radius:22px;padding:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-.vapt-painel .topo{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#64748B;margin-bottom:18px}
-.vapt-painel .dia{font-family:Syne,sans-serif;color:#F8FAFC;font-weight:700;font-size:16px}
+.vapt-painel{background:var(--vp-marinho-2);border:1px solid var(--vp-linha);border-radius:22px;padding:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.vapt-painel .topo{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#7F97AA;margin-bottom:18px}
+.vapt-painel .dia{font-family:Nunito,sans-serif;color:#F8FAFC;font-weight:900;font-size:17px}
 .agenda{display:grid;gap:10px}
-.item{display:flex;align-items:center;gap:14px;background:#0B1220;border:1px solid #1E293B;border-radius:14px;padding:14px 16px}
-.item .hora{font-size:13px;color:#93C5FD;width:50px;flex:none}
+.item{display:flex;align-items:center;gap:14px;background:var(--vp-marinho);border:1px solid var(--vp-linha);border-left:3px solid var(--vp-turq);border-radius:14px;padding:14px 16px}
+.item .hora{font-size:13px;color:var(--vp-turq);width:50px;flex:none}
 .item .pet{flex:1;min-width:0}
-.item .pet b{display:block;color:#F1F5F9;font-weight:500;font-size:14px}
-.item .pet small{color:#64748B;font-size:12px}
-.status{font-size:11px;border-radius:999px;padding:4px 10px;white-space:nowrap}
-.s-ok{background:rgba(34,197,94,.14);color:#86EFAC}
+.item .pet b{display:block;color:#F1F5F9;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:14px}
+.item .pet small{color:#7F97AA;font-size:12px}
+.status{font-size:11px;border-radius:999px;padding:4px 10px;white-space:nowrap;font-weight:600}
+.s-ok{background:rgba(0,180,197,.16);color:#5FD8E4}
 .s-wa{background:rgba(37,211,102,.14);color:#86EFAC}
-.s-pix{background:rgba(139,92,246,.18);color:#C4B5FD}
-.zap{margin-top:16px;background:#0B1220;border:1px solid #1E293B;border-radius:14px;padding:14px 16px;font-size:13px;color:#CBD5E1;line-height:1.6}
-.zap small{display:block;color:#64748B;font-size:11px;letter-spacing:1px;margin-bottom:6px;text-transform:uppercase}
-.piloto{margin-top:18px;font-size:12px;color:#94A3B8;text-align:center}
+.s-pix{background:rgba(255,107,74,.16);color:#FF9C85}
+.zap{margin-top:16px;background:var(--vp-marinho);border:1px solid var(--vp-linha);border-radius:14px;padding:14px 16px;font-family:Inter,system-ui,sans-serif;font-size:13px;color:#D6E2EA;line-height:1.6}
+.zap small{display:block;color:#7F97AA;font-size:11px;letter-spacing:1px;margin-bottom:6px;text-transform:uppercase}
+.piloto{margin-top:18px;font-size:12px;color:#A9BCCB;text-align:center}
 
 /* ---------- sinais ---------- */
 .sinais{background:var(--fundo-alt)}
@@ -523,12 +526,11 @@ footer{border-top:1px solid var(--linha);padding:56px 0 48px;background:var(--fu
     <div>
       <span class="kicker">Produto JDE</span>
       <div class="vapt-marca">
-        <div class="logo" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19c-3 0-5-2-5-4.5 0-2 1.5-3 2.5-4.5M16 12c1 0 2.5 1 2.5 3 0 2.5-2 4.5-5 4.5"/><circle cx="6" cy="8" r="1.6" fill="#fff"/><circle cx="10" cy="5" r="1.6" fill="#fff"/><circle cx="14" cy="5" r="1.6" fill="#fff"/><circle cx="18" cy="8" r="1.6" fill="#fff"/></svg>
-        </div>
-        <div><b>VaptPet</b><span>O APP DO SEU BANHO E TOSA</span></div>
+        <div class="logo"><img src="vaptpet-simbolo.png" width="176" height="127" alt="Símbolo do VaptPet"></div>
+        <div><b>Vapt<strong>Pet</strong></b><span>O APP DO SEU BANHO E TOSA</span></div>
       </div>
       <h3 class="frase">Agenda, atendimento e WhatsApp no mesmo lugar.</h3>
+      <span class="slogan">Marcou. Levou. VaptPet!</span>
       <p>Cadastro com 3 campos, cada pet acompanhado do agendamento à entrega, tutor avisado no WhatsApp e Pix na hora. Com o nome e o logo do seu pet shop.</p>
       <ul>
         <li>Mensagens prontas para confirmar horário e avisar que o pet está pronto</li>
