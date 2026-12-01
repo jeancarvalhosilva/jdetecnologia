@@ -498,6 +498,23 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
 @media (max-width:760px){.vapt-topo{grid-template-columns:1fr}.vapt-topo .cta{justify-content:flex-start}.confianca{grid-template-columns:1fr}}
 @media (max-width:560px){.recursos{grid-template-columns:1fr}.etapas .seta{display:none}}
 
+/* destaque: lembrete na agenda do tutor */
+.agenda-tutor{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,.9fr);gap:24px;align-items:center;border:1px solid rgba(0,180,197,.45);border-radius:22px;padding:24px 26px;background:linear-gradient(120deg,rgba(0,180,197,.12),rgba(255,107,74,.08))}
+.agenda-tutor .ag-ico{width:56px;height:56px;border-radius:16px;background:rgba(0,180,197,.18);color:#5FD8E4;display:grid;place-items:center}
+.agenda-tutor .ag-ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.agenda-tutor h3{font-family:Nunito,sans-serif;font-size:20px;font-weight:900;color:#F8FAFC;margin-bottom:6px;line-height:1.25}
+.agenda-tutor p{font-size:14px;color:#C4D3DE}
+.ag-notif{background:#F8FAFC;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 16px 30px -14px rgba(0,0,0,.6);font-family:Inter,sans-serif}
+.ag-notif .ni{width:34px;height:34px;border-radius:9px;border:1px solid #E3E8EE;display:grid;place-items:center;color:#D93025;flex:none;background:#fff}
+.ag-notif .ni svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.ag-notif small{display:block;font-size:11px;color:#51627A}
+.ag-notif b{display:block;font-size:13.5px;color:#0F2942;line-height:1.25}
+.ag-notif span{display:block;font-size:12px;color:#51627A}
+.ag-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ag-tags span{font-family:Inter,sans-serif;font-size:12px;font-weight:600;color:#E6EEF4;border:1px solid var(--vp-linha);background:rgba(255,255,255,.05);border-radius:999px;padding:4px 10px}
+@media (max-width:900px){.agenda-tutor{grid-template-columns:auto minmax(0,1fr)}.ag-notif{grid-column:1/-1}}
+@media (max-width:560px){.agenda-tutor{grid-template-columns:1fr;padding:22px}}
+
 /* piloto */
 .piloto-faixa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:linear-gradient(120deg,rgba(255,107,74,.10),rgba(0,180,197,.10));border:1px solid var(--linha);border-radius:24px;padding:30px 34px}
 .piloto-faixa .selo-30{width:104px;height:104px;border-radius:50%;background:#FF6B4A;color:#0F2942;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Nunito,sans-serif;transform:rotate(-6deg);box-shadow:0 14px 28px -10px rgba(255,107,74,.7);flex:none}
@@ -659,18 +676,31 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
 
     <div class="recursos">
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Agenda do dia numa tela</h3><p>Cor por status, alerta de atraso e o próximo passo em cada card. Cadastro com só 3 campos obrigatórios.</p></article>
-      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></div><h3>Tutor avisado no WhatsApp</h3><p>Mensagens prontas para confirmar o horário e avisar que o pet está pronto. Você só toca em enviar.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></div><h3>Tutor avisado no WhatsApp</h3><p>Mensagens prontas para confirmar o horário e avisar que o pet está pronto, com link para salvar na agenda. Você só toca em enviar.</p></article>
       <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></div><h3>Pix na hora</h3><p>QR Code e Pix copia e cola com o valor certo. Também dinheiro e cartão, e o caixa do dia fechado em um toque.</p></article>
       <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Ficha e histórico do pet <span class="novo">Novo</span></h3><p>Alertas como “não tosar”, tosa preferida, vacinas e o histórico com frequência e gasto médio.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div><h3>Com a cara do seu pet shop</h3><p>Seu logo e seu nome no topo do app, seus serviços e preços por espécie e porte, com reajuste em um toque.</p></article>
     </div>
 
+    <div class="agenda-tutor">
+      <div class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div>
+      <div>
+        <h3>O tutor não esquece: a agenda do celular lembra por ele <span class="novo">Novo</span></h3>
+        <p>A confirmação no WhatsApp já vai com um link. O tutor toca, salva o horário na agenda dele e o celular avisa 1 dia e 2 horas antes. Sem instalar nada.</p>
+        <div class="ag-tags" aria-label="Agendas compatíveis"><span>Google Agenda</span><span>iPhone</span><span>Outlook</span></div>
+      </div>
+      <div class="ag-notif" role="img" aria-label="Exemplo de notificação da agenda do tutor: amanhã, 11:00, banho e hidratação do Bob no Espaço Patinhas">
+        <span class="ni" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+        <div aria-hidden="true"><small>Agenda · amanhã</small><b>Banho + hidratação do Bob</b><span>11:00 · Espaço Patinhas</span></div>
+      </div>
+    </div>
+
     <div class="fluxo">
       <h3>Cada pet acompanhado do início ao fim</h3>
       <ul class="etapas" aria-label="Etapas do atendimento">
         <li><i style="background:#3B5BDB"></i>Agendado</li><li class="seta" aria-hidden="true">→</li>
-        <li><i style="background:#7C3AED"></i>Confirmado</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#7C3AED"></i>Confirmado e na agenda do tutor</li><li class="seta" aria-hidden="true">→</li>
         <li><i style="background:#2563EB"></i>Check-in com foto</li><li class="seta" aria-hidden="true">→</li>
         <li><i style="background:#16A34A"></i>Em atendimento</li><li class="seta" aria-hidden="true">→</li>
         <li><i style="background:#22C55E"></i>Pronto</li><li class="seta" aria-hidden="true">→</li>
