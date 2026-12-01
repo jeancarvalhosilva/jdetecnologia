@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JDE Tecnologia · Consultoria Oracle, integrações e o app VaptPet</title>
-<meta name="description" content="JDE Tecnologia: consultoria em desenvolvimento e integração de sistemas em Oracle (PL/SQL, APEX, ORDS, APIs REST). Também somos criadores do VaptPet, o app de agenda para banho e tosa. Londrina, PR.">
+<title>JDE Tecnologia · Criadora do VaptPet e consultoria em sistemas</title>
+<meta name="description" content="JDE Tecnologia, criadora do VaptPet: o app que organiza o banho e tosa, com agenda, WhatsApp, Pix e painel do negócio. Também fazemos consultoria em desenvolvimento, integrações e modernização de sistemas legados. Londrina, PR.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jdetecnologia.com.br/">
@@ -19,15 +19,15 @@
 <meta property="og:site_name" content="JDE Tecnologia">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://jdetecnologia.com.br/">
-<meta property="og:title" content="JDE Tecnologia · Consultoria Oracle, integrações e VaptPet">
-<meta property="og:description" content="Seu sistema legado não precisa ser jogado fora. Integração, documentação e camadas entre sistemas.">
+<meta property="og:title" content="JDE Tecnologia · Criadora do VaptPet">
+<meta property="og:description" content="O app que organiza o banho e tosa, do agendamento à entrega do pet. E consultoria em sistemas para a sua empresa.">
 <meta property="og:image" content="https://jdetecnologia.com.br/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logotipo da JDE Tecnologia">
+<meta property="og:image:alt" content="JDE Tecnologia, criadora do VaptPet">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JDE Tecnologia · integração de sistemas e VaptPet">
-<meta name="twitter:description" content="Seu sistema legado não precisa ser jogado fora.">
+<meta name="twitter:title" content="JDE Tecnologia · Criadora do VaptPet">
+<meta name="twitter:description" content="O app que organiza o banho e tosa. E consultoria em sistemas.">
 <meta name="twitter:image" content="https://jdetecnologia.com.br/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,7 @@ gtag('config', 'G-GFCHZHEJ7S');
       "logo": "https://jdetecnologia.com.br/icone-transp-512.png",
       "email": "contato@jdetecnologia.com.br",
       "telephone": "+55 43 99951-1143",
-      "description": "Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle, e criadora do VaptPet.",
+      "description": "Criadora do VaptPet, app para banho e tosa, e consultoria em desenvolvimento, integração e modernização de sistemas.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Londrina",
@@ -93,7 +93,7 @@ gtag('config', 'G-GFCHZHEJ7S');
       "name": "VaptPet",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "description": "App para banho e tosa: agenda, acompanhamento de cada pet, aviso ao tutor pelo WhatsApp e cobrança com Pix.",
+      "description": "App para banho e tosa: agenda, acompanhamento de cada pet, aviso ao tutor pelo WhatsApp, cobrança com Pix e painel do negócio.",
       "url": "https://vaptpet.com.br/",
       "publisher": { "@id": "https://jdetecnologia.com.br/#organizacao" },
       "offers": {
@@ -315,6 +315,7 @@ html[data-tema="dark"] .selo b{color:#0B1220}
 .r-th .rico{background:#101010}
 .rede .rico svg path,.rede .rico svg{fill:#fff}
 .r-ig .rico svg{fill:none;stroke:#fff;stroke-width:2.2}
+.r-th .rico svg path{fill:none}
 
 /* ---------- formulário / fechamento ---------- */
 .fechamento{
@@ -405,6 +406,138 @@ html[data-tema="dark"] .topo-btn:hover{background:#273449}
 html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
 @media (hover:hover){.topo-btn:hover .dica,.topo-btn:focus-visible .dica{opacity:1;transform:translate(0,-50%)}}
 @media (max-width:760px){.topo-btn{width:46px;height:46px;right:14px;bottom:20px}}
+
+/* =========================================================
+   Reformulação dez/2026: VaptPet em destaque, consultoria resumida
+   ========================================================= */
+.vp{--vp-turq:#00B4C5;--vp-turq-t:#00707B;--vp-coral:#FF6B4A;--vp-marinho:#0F2942}
+.link-sutil{display:inline-flex;align-items:center;gap:6px;margin-top:22px;font-size:13px;color:var(--texto);text-decoration:none;border-bottom:1px dashed var(--linha);padding-bottom:2px;transition:color .18s,border-color .18s}
+.link-sutil:hover{color:var(--azul);border-color:var(--azul)}
+.hero h1.produto-h1{max-width:15ch}
+.hero .selo b{white-space:nowrap}
+@media (max-width:560px){.so-desk{display:none}}
+.hero .selo b.vp-b{background:#FF6B4A;color:#0F2942}
+.btn-vp{background:#FF6B4A;border-color:#FF6B4A;color:#0F2942;font-weight:500}
+.btn-vp:hover{background:#FF8466;border-color:#FF8466;color:#0F2942;box-shadow:0 10px 24px -12px rgba(255,107,74,.8)}
+html[data-tema="dark"] .btn-vp{background:#FF6B4A;border-color:#FF6B4A;color:#0F2942}
+html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;color:#0F2942}
+
+/* produto no hero: celular do VaptPet ligado por nós (identidade JDE) */
+.produto{position:relative;width:100%;max-width:500px;margin-left:auto;aspect-ratio:500/560}
+.produto .fios{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.no-chip{position:absolute;left:0;display:flex;align-items:center;gap:10px;background:var(--fundo);border:1px solid var(--linha);border-radius:14px;padding:10px 14px 10px 10px;box-shadow:var(--sombra);font-size:12.5px;color:var(--titulo);z-index:2;width:150px}
+.no-chip i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
+.no-chip i svg{width:17px;height:17px}
+.no-chip b{display:block;font-family:Syne,sans-serif;font-size:13.5px;font-weight:700;line-height:1.2}
+.no-chip small{display:block;font-size:11px;color:var(--texto-suave);line-height:1.3}
+.c1{top:14%}.c2{top:44%}.c3{top:74%}
+.vp-cel{position:absolute;right:0;top:0;width:57%;border-radius:40px;background:#0F2942;padding:10px;box-shadow:0 30px 60px -20px rgba(15,41,66,.55);z-index:1}
+.vp-tela{border-radius:31px;background:#F5F7F9;padding:16px 12px 14px;display:flex;flex-direction:column;gap:8px;font-family:Inter,system-ui,sans-serif;color:#0F2942}
+.vp-cab{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.vp-est{display:flex;align-items:center;gap:6px;min-width:0}
+.vp-tile{width:32px;height:32px;border-radius:8px;border:1px solid #B8E8ED;background:#E0F6F8;color:#005A63;display:grid;place-items:center;font-family:Nunito,sans-serif;font-weight:900;font-size:11.5px;flex:none}
+.vp-nome{font-family:Nunito,sans-serif;font-weight:800;font-size:12px;line-height:1.15;max-width:88px}
+.vp-mk{display:flex;align-items:center;gap:3px;font-family:Nunito,sans-serif;font-size:13px;font-weight:700;flex:none}
+.vp-mk img{width:18px;height:auto}
+.vp-mk b{font-weight:900}
+.vp-data{display:flex;justify-content:space-between;align-items:center;gap:4px;font-size:9px;color:#51627A}
+.vp-sinc{font-size:8.5px;font-weight:700;background:#E3F4EA;color:#146C34;border-radius:999px;padding:2px 7px;white-space:nowrap}
+.vp-hoje{font-family:Inter,sans-serif;font-weight:800;font-size:18px;line-height:1;margin-top:-2px;color:#0F2942;letter-spacing:-.01em}
+.vp-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.vp-kpis div{background:#fff;border-radius:10px;padding:6px 7px}
+.vp-kpis small{display:block;font-size:8.5px;color:#51627A}
+.vp-kpis b{display:block;font-size:12px;font-weight:800;white-space:nowrap}
+.vp-ag{display:flex;align-items:center;gap:7px;border:1px solid;border-left-width:4px;border-radius:12px;padding:7px 8px}
+.vp-ag .h{font-weight:800;font-size:11px;width:32px;flex:none}
+.vp-ag .p{flex:1;min-width:0}
+.vp-ag .p b{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vp-ag .p small{display:block;font-size:9.5px;color:#51627A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vp-pill{font-size:9px;font-weight:700;padding:2px 7px;border-radius:999px;white-space:nowrap}
+.a-pronto{background:#E5F6EB;border-color:#86CFA0;border-left-color:#15803D}.a-pronto .vp-pill{background:#15803D;color:#fff}
+.a-atend{background:#EFFBF3;border-color:#B5E5C4;border-left-color:#16A34A}.a-atend .vp-pill{background:#DCFCE7;color:#166534}
+.a-conf{background:#F6F3FF;border-color:#D6CBFA;border-left-color:#7C3AED}.a-conf .vp-pill{background:#EDE9FE;color:#5B21B6}
+.a-agen{background:#EEF2FB;border-color:#BFCDEB;border-left-color:#1E3A8A}.a-agen .vp-pill{background:#1E3A8A;color:#fff}
+.vp-mais{background:#FF6B4A;border-radius:999px;text-align:center;font-weight:800;font-size:12px;padding:9px;color:#0F2942}
+.legenda-hero{position:absolute;right:0;bottom:-4px;width:57%;text-align:center;font-size:11px;color:var(--texto-suave);font-style:italic}
+@media (max-width:900px){.produto{margin:0 auto;max-width:440px}}
+@media (max-width:520px){.produto{aspect-ratio:auto;max-width:300px}.produto .fios,.no-chip{display:none}.vp-cel{position:relative;width:100%}.legenda-hero{position:static;width:100%;margin-top:10px;display:block}}
+
+/* faixa de números */
+.numeros{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--fundo-alt);padding:30px 0}
+.numeros ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.numeros li{display:flex;flex-direction:column;gap:2px}
+.numeros b{font-family:Syne,sans-serif;font-size:clamp(24px,3vw,34px);font-weight:800;color:var(--titulo);line-height:1.1;letter-spacing:-0.02em}
+.numeros b em{font-style:normal;background:linear-gradient(90deg,var(--azul),var(--violeta));-webkit-background-clip:text;background-clip:text;color:transparent}
+.numeros span{font-size:13px}
+@media (max-width:760px){.numeros ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* VaptPet: recursos */
+.vapt-topo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;margin-bottom:44px}
+.vapt-topo .cta{justify-content:flex-end}
+.recursos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rec{background:rgba(255,255,255,.04);border:1px solid var(--vp-linha);border-radius:20px;padding:24px;transition:transform .22s,border-color .22s,background .22s}
+.rec:hover{transform:translateY(-3px);border-color:rgba(0,180,197,.6);background:rgba(0,180,197,.06)}
+.rec .ri{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(0,180,197,.14);color:#5FD8E4;margin-bottom:16px}
+.rec .ri.coral{background:rgba(255,107,74,.16);color:#FF9C85}
+.rec .ri svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.rec h3{font-family:Nunito,sans-serif;font-size:19px;font-weight:900;color:#F8FAFC;margin-bottom:6px;letter-spacing:-0.2px;line-height:1.25}
+.rec p{font-size:14px;color:#A9BCCB}
+.novo{display:inline-block;vertical-align:middle;background:#FF6B4A;color:#0F2942;font-family:Nunito,sans-serif;font-size:10.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:6px;line-height:1.4}
+.fluxo{margin-top:44px;border:1px solid var(--vp-linha);border-radius:22px;padding:24px 26px;background:rgba(0,0,0,.12)}
+.fluxo h3{font-family:Nunito,sans-serif;color:#F8FAFC;font-size:18px;font-weight:900;margin-bottom:16px}
+.vapt ul.etapas{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;margin:0!important}
+.etapas li{display:inline-flex!important;align-items:center;gap:8px;font-family:Inter,sans-serif;font-size:13.5px;color:#E6EEF4;background:rgba(255,255,255,.05);border:1px solid var(--vp-linha);border-radius:999px;padding:7px 14px 7px 10px}
+.etapas li::before{display:none!important}
+.etapas li i{width:10px;height:10px;border-radius:50%;flex:none}
+.etapas .seta{color:#5C7A90;font-size:14px;background:none;border:0;padding:0}
+.confianca{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.confianca div{display:flex;gap:12px;align-items:flex-start;font-family:Inter,sans-serif;font-size:13.5px;color:#C4D3DE;line-height:1.55}
+.confianca svg{flex:none;width:20px;height:20px;color:#5FD8E4;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.confianca b{display:block;color:#F8FAFC;font-weight:600}
+@media (max-width:1024px){.recursos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.vapt-topo{grid-template-columns:1fr}.vapt-topo .cta{justify-content:flex-start}.confianca{grid-template-columns:1fr}}
+@media (max-width:560px){.recursos{grid-template-columns:1fr}.etapas .seta{display:none}}
+
+/* piloto */
+.piloto-faixa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:linear-gradient(120deg,rgba(255,107,74,.10),rgba(0,180,197,.10));border:1px solid var(--linha);border-radius:24px;padding:30px 34px}
+.piloto-faixa .selo-30{width:104px;height:104px;border-radius:50%;background:#FF6B4A;color:#0F2942;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Nunito,sans-serif;transform:rotate(-6deg);box-shadow:0 14px 28px -10px rgba(255,107,74,.7);flex:none}
+.piloto-faixa .selo-30 b{font-size:38px;font-weight:900;line-height:.9}
+.piloto-faixa .selo-30 span{font-size:12px;font-weight:900;line-height:1.1;text-align:center}
+.piloto-faixa h2{font-size:clamp(22px,2.6vw,28px);font-weight:700;margin-bottom:6px}
+.piloto-faixa p{font-size:14px}
+.piloto-faixa .cta{flex-wrap:nowrap}
+@media (max-width:900px){.piloto-faixa{grid-template-columns:auto minmax(0,1fr)}.piloto-faixa .cta{grid-column:1/-1;flex-wrap:wrap}}
+@media (max-width:560px){.piloto-faixa{grid-template-columns:1fr;padding:26px 22px}.piloto-faixa .selo-30{width:88px;height:88px}.piloto-faixa .selo-30 b{font-size:32px}}
+
+/* consultoria resumida */
+.consultoria{background:var(--fundo-alt)}
+.cons-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.cons-grid .titulo{max-width:16ch}
+.cons-grid .intro{margin-bottom:26px}
+.cons-lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cons{background:var(--fundo);border:1px solid var(--linha);border-radius:var(--raio);padding:22px;transition:border-color .2s,transform .2s}
+.cons:hover{border-color:var(--azul);transform:translateY(-2px)}
+.cons .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(59,130,246,.10);color:var(--azul);margin-bottom:14px}
+.cons .ico svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cons h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.cons p{font-size:13.5px;line-height:1.65}
+.stack.mini{margin-top:18px;gap:8px}
+.stack.mini .chip{font-size:12px;padding:5px 10px}
+@media (max-width:900px){.cons-grid{grid-template-columns:1fr;gap:28px}}
+@media (max-width:560px){.cons-lista{grid-template-columns:1fr}}
+
+/* dois caminhos no fechamento */
+.caminhos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px;text-align:left}
+.caminho{border:1px solid rgba(148,163,184,.25);border-radius:18px;padding:24px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:10px}
+.caminho small{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#93C5FD}
+.caminho.pet small{color:#5FD8E4}
+.caminho h3{font-family:Syne,sans-serif;color:#fff;font-size:20px;font-weight:700}
+.caminho p{margin:0!important;max-width:none!important;font-size:14px}
+.caminho .btn{margin-top:8px!important;align-self:flex-start}
+.fechamento .caminho.pet .btn{background:#FF6B4A;border-color:#FF6B4A;color:#0F2942}
+.fechamento .caminho.pet .btn:hover{background:#FF8466;border-color:#FF8466}
+@media (max-width:760px){.caminhos{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -426,8 +559,9 @@ html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
       </span>
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#servicos">Serviços</a>
       <a href="#vaptpet">VaptPet</a>
+      <a href="#piloto">Piloto grátis</a>
+      <a href="#consultoria">Consultoria</a>
       <a href="#redes">Redes</a>
     </nav>
     <div class="acoes">
@@ -442,193 +576,166 @@ html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
 
 <main>
 
-<!-- ============ HERO ============ -->
+<!-- ============ HERO: VaptPet em destaque ============ -->
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="selo"><b>NOVO</b> VaptPet: app para banho e tosa</span>
-      <h1>Seu sistema legado <em>não precisa</em> ser jogado fora.</h1>
-      <p class="lead">Integração bem feita, documentação e uma camada entre sistemas que deixa o fluxo visível e fácil de manter. Oracle, APEX, ORDS e APIs REST.</p>
+      <span class="selo"><b class="vp-b">PILOTO ABERTO</b> 30 dias grátis<span class="so-desk">&nbsp;em Londrina e região</span></span>
+      <h1 class="produto-h1">Criamos o <em>VaptPet</em>: o app que organiza o banho e tosa.</h1>
+      <p class="lead">Do agendamento à entrega do pet, em poucos toques: agenda do dia, tutor avisado no WhatsApp, Pix na hora e os números do negócio no celular. Feito pela JDE Tecnologia, com a mesma engenharia que aplicamos em sistemas corporativos.</p>
       <div class="cta">
-        <button class="btn" data-abrir-form type="button">
-          Falar com a JDE
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
-        <a class="btn btn-ghost" href="#vaptpet">Conhecer o VaptPet</a>
-      </div>
-    </div>
-
-    <svg class="grafico" viewBox="0 0 400 320" role="img" aria-label="Três sistemas conectados a um ponto central que distribui para outros dois">
-      <path class="linha-anim" style="animation-delay:.05s;stroke:var(--azul-claro)" d="M40 60 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.15s;stroke:var(--azul)" d="M40 160 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.25s;stroke:var(--violeta)" d="M40 260 L200 160" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.5s;stroke:var(--azul)" d="M200 160 L340 100" fill="none" stroke-width="4" stroke-linecap="round"/>
-      <path class="linha-anim" style="animation-delay:.58s;stroke:var(--azul)" d="M200 160 L340 220" fill="none" stroke-width="4" stroke-linecap="round"/>
-
-      <circle r="4.5" fill="var(--azul)" class="pulso">
-        <animateMotion path="M40 60 L200 160" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4.5" fill="var(--azul)" class="pulso">
-        <animateMotion path="M40 160 L200 160" dur="2.6s" begin="1.75s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="1.75s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4.5" fill="var(--violeta)" class="pulso">
-        <animateMotion path="M40 260 L200 160" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="2.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4.5" fill="var(--azul)" class="pulso">
-        <animateMotion path="M200 160 L340 100" dur="2.6s" begin="2.9s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="2.9s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4.5" fill="var(--violeta)" class="pulso">
-        <animateMotion path="M200 160 L340 220" dur="2.6s" begin="3.35s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.8;1" dur="2.6s" begin="3.35s" repeatCount="indefinite"/>
-      </circle>
-
-      <circle cx="200" cy="160" r="16" fill="none" stroke="var(--azul)" stroke-width="2" opacity="0">
-        <animate attributeName="r" values="17;33" dur="2.6s" begin="2.65s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values=".45;0" dur="2.6s" begin="2.65s" repeatCount="indefinite"/>
-      </circle>
-
-      <circle class="no-anim" style="animation-delay:.05s;fill:var(--azul-claro)" cx="40" cy="60" r="9"/>
-      <circle class="no-anim" style="animation-delay:.15s;fill:var(--azul)" cx="40" cy="160" r="9"/>
-      <circle class="no-anim" style="animation-delay:.25s;fill:var(--violeta)" cx="40" cy="260" r="9"/>
-      <circle class="no-anim respira" style="animation-delay:.42s;fill:var(--azul)" cx="200" cy="160" r="17"/>
-      <circle class="no-anim" style="animation-delay:.78s;fill:var(--azul-claro)" cx="340" cy="100" r="9"/>
-      <circle class="no-anim" style="animation-delay:.86s;fill:var(--violeta)" cx="340" cy="220" r="9"/>
-    </svg>
-  </div>
-</div>
-
-<!-- ============ SERVIÇOS ============ -->
-<section id="servicos">
-  <div class="wrap">
-    <span class="kicker">O que fazemos</span>
-    <h2 class="titulo">Engenharia por trás do seu negócio</h2>
-    <p class="intro">Transformamos desafios operacionais em tecnologia robusta. Cuidamos da engenharia para você crescer com estabilidade e continuidade.</p>
-
-    <div class="servicos">
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
-        <h3>Oracle e PL/SQL</h3>
-        <p>Desenvolvimento e sustentação de pacotes, procedures e rotinas de banco com código padronizado e documentado.</p>
-        <div class="tags"><span class="tag">PL/SQL</span><span class="tag">APEX</span><span class="tag">ORDS</span><span class="tag">Forms e Reports</span></div>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6H5v12h4M15 6h4v12h-4M9 12h6"/></svg></div>
-        <h3>Integrações entre sistemas</h3>
-        <p>Camada de integração desenhada para durar: log, reprocessamento, tratamento de erro e contrato definido entre as pontas.</p>
-        <div class="tags"><span class="tag">API REST</span><span class="tag">JSON</span><span class="tag">XML</span></div>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div>
-        <h3>Modernização de legado</h3>
-        <p>Substituímos motores antigos por interfaces documentadas, em etapas, sem interromper a operação nem reescrever o que já funciona.</p>
-        <div class="tags"><span class="tag">Migração por etapas</span><span class="tag">Documentação</span></div>
-      </article>
-      <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></div>
-        <h3>Sustentação e DevOps</h3>
-        <p>Esteira de CI/CD, versionamento de objetos de banco, controle de ambientes e suporte contínuo depois da entrega.</p>
-        <div class="tags"><span class="tag">Azure DevOps</span><span class="tag">Git</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ VAPTPET ============ -->
-<section id="vaptpet" class="vapt">
-  <div class="wrap vapt-grid">
-    <div>
-      <span class="kicker">Produto JDE</span>
-      <div class="vapt-marca">
-        <div class="logo"><img src="vaptpet-simbolo.png" width="176" height="127" alt="Símbolo do VaptPet"></div>
-        <div><b>Vapt<strong>Pet</strong></b><span>O APP DO SEU BANHO E TOSA</span></div>
-      </div>
-      <h3 class="frase">Agenda, atendimento e WhatsApp no mesmo lugar.</h3>
-      <span class="slogan">Marcou. Levou. VaptPet!</span>
-      <p>Cadastro com 3 campos, cada pet acompanhado do agendamento à entrega, tutor avisado no WhatsApp e Pix na hora. Com o nome e o logo do seu pet shop.</p>
-      <ul>
-        <li>Mensagens prontas para confirmar horário e avisar que o pet está pronto</li>
-        <li>Cobrança com QR Code Pix, dinheiro ou cartão</li>
-        <li>Nome do tutor, pet, serviço e horário já preenchidos</li>
-      </ul>
-      <div class="cta">
-        <a class="btn" href="https://vaptpet.com.br/" target="_blank" rel="noopener">
+        <a class="btn btn-vp" href="https://vaptpet.com.br/" target="_blank" rel="noopener">
           Conhecer o VaptPet
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
-        <a class="btn btn-ghost" href="https://forms.gle/SfnMGTae2GZNxTL28" target="_blank" rel="noopener">Ganhar 30 dias grátis</a>
+        <a class="btn btn-ghost" href="#piloto">Ganhar 30 dias grátis</a>
+      </div>
+      <a class="link-sutil" href="#consultoria">Procura consultoria em sistemas? Veja nossos serviços ↓</a>
+    </div>
+
+    <figure class="produto vp" style="margin:0">
+      <svg class="fios" viewBox="0 0 500 560" aria-hidden="true" preserveAspectRatio="none">
+        <path class="linha-anim" style="animation-delay:.2s;stroke:var(--azul-claro)" d="M150 103 C 196 103, 196 150, 240 150" fill="none" stroke-width="3" stroke-linecap="round"/>
+        <path class="linha-anim" style="animation-delay:.35s;stroke:var(--azul)" d="M150 271 L 240 271" fill="none" stroke-width="3" stroke-linecap="round"/>
+        <path class="linha-anim" style="animation-delay:.5s;stroke:var(--violeta)" d="M150 439 C 196 439, 196 392, 240 392" fill="none" stroke-width="3" stroke-linecap="round"/>
+        <circle r="4" fill="var(--azul)" class="pulso"><animateMotion path="M150 103 C 196 103, 196 150, 240 150" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+        <circle r="4" fill="var(--azul)" class="pulso"><animateMotion path="M150 271 L 240 271" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+        <circle r="4" fill="var(--violeta)" class="pulso"><animateMotion path="M150 439 C 196 439, 196 392, 240 392" dur="2.4s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="2s" repeatCount="indefinite"/></circle>
+      </svg>
+      <div class="no-chip c1" aria-hidden="true"><i style="background:rgba(59,130,246,.12);color:var(--azul)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span><b>Agenda</b><small>só horários livres</small></span></div>
+      <div class="no-chip c2" aria-hidden="true"><i style="background:rgba(37,211,102,.14);color:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></i><span><b>WhatsApp</b><small>tutor avisado</small></span></div>
+      <div class="no-chip c3" aria-hidden="true"><i style="background:rgba(139,92,246,.14);color:var(--violeta)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></i><span><b>Pix</b><small>QR Code na hora</small></span></div>
+
+      <div class="vp-cel" role="img" aria-label="Tela Hoje do app VaptPet: logo e nome do pet shop no topo, indicadores do dia e atendimentos por status">
+        <div class="vp-tela" aria-hidden="true">
+          <div class="vp-cab"><span class="vp-est"><span class="vp-tile">EP</span><span class="vp-nome">Espaço Patinhas</span></span><span class="vp-mk"><img src="vaptpet-simbolo.png" alt=""><span>Vapt<b>Pet</b></span></span></div>
+          <div class="vp-data"><span>terça-feira, 1 de dezembro</span><span class="vp-sinc">Sincronizado</span></div>
+          <div class="vp-hoje">Hoje</div>
+          <div class="vp-kpis"><div><small>Atendidos</small><b>3 de 7</b></div><div><small>Previsto</small><b>R$ 485</b></div><div><small>Recebido</small><b>R$ 210</b></div></div>
+          <div class="vp-ag a-pronto"><span class="h">08:30</span><span class="p"><b>Fred · Shih-tzu</b><small>Banho + tosa higiênica</small></span><span class="vp-pill">Pronto</span></div>
+          <div class="vp-ag a-atend"><span class="h">09:00</span><span class="p"><b>Pipoca · Poodle</b><small>Tosa na tesoura</small></span><span class="vp-pill">Em atend.</span></div>
+          <div class="vp-ag a-conf"><span class="h">11:00</span><span class="p"><b>Bob · Golden</b><small>Banho + hidratação</small></span><span class="vp-pill">Confirmado</span></div>
+          <div class="vp-ag a-agen"><span class="h">14:00</span><span class="p"><b>Frida · Persa</b><small>Banho · em domicílio</small></span><span class="vp-pill">Agendado</span></div>
+          <div class="vp-mais">+ Agendar</div>
+        </div>
+      </div>
+      <figcaption class="legenda-hero">Imagem ilustrativa da tela Hoje do VaptPet.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- ============ NÚMEROS ============ -->
+<div class="numeros">
+  <div class="wrap">
+    <ul aria-label="O VaptPet em números">
+      <li><b><em>3</em> campos</b><span>para cadastrar tutor e pet</span></li>
+      <li><b><em>1</em> toque</b><span>por etapa do atendimento</span></li>
+      <li><b><em>6</em> etapas</b><span>do agendamento à entrega</span></li>
+      <li><b><em>30</em> dias</b><span>grátis no piloto</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ VAPTPET ============ -->
+<section id="vaptpet" class="vapt">
+  <div class="wrap">
+    <div class="vapt-topo">
+      <div>
+        <span class="kicker">Produto JDE</span>
+        <div class="vapt-marca">
+          <div class="logo"><img src="vaptpet-simbolo.png" width="176" height="127" alt="Símbolo do VaptPet"></div>
+          <div><b>Vapt<strong>Pet</strong></b><span>O APP DO SEU BANHO E TOSA</span></div>
+        </div>
+        <h2 class="titulo" style="max-width:22ch">Feito para quem dá banho e tosa, não para quem preenche formulário.</h2>
+        <span class="slogan">Marcou. Levou. VaptPet!</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://vaptpet.com.br/" target="_blank" rel="noopener">
+          Ver o site do VaptPet
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
       </div>
     </div>
 
-    <div class="vapt-painel" aria-hidden="true">
-      <div class="topo"><span class="dia">Hoje · agenda</span><span>3 atendimentos</span></div>
-      <div class="agenda">
-        <div class="item"><span class="hora">08:30</span><div class="pet"><b>Thor · banho + tosa</b><small>Tutora: Carla</small></div><span class="status s-wa">WhatsApp</span></div>
-        <div class="item"><span class="hora">10:00</span><div class="pet"><b>Mel · banho</b><small>Tutor: Rafael</small></div><span class="status s-ok">Pronto</span></div>
-        <div class="item"><span class="hora">14:30</span><div class="pet"><b>Bob · tosa higiênica</b><small>Tutora: Ana</small></div><span class="status s-pix">Pix</span></div>
+    <div class="recursos">
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Agenda do dia numa tela</h3><p>Cor por status, alerta de atraso e o próximo passo em cada card. Cadastro com só 3 campos obrigatórios.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></div><h3>Tutor avisado no WhatsApp</h3><p>Mensagens prontas para confirmar o horário e avisar que o pet está pronto. Você só toca em enviar.</p></article>
+      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></div><h3>Pix na hora</h3><p>QR Code e Pix copia e cola com o valor certo. Também dinheiro e cartão, e o caixa do dia fechado em um toque.</p></article>
+      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Ficha e histórico do pet <span class="novo">Novo</span></h3><p>Alertas como “não tosar”, tosa preferida, vacinas e o histórico com frequência e gasto médio.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div><h3>Com a cara do seu pet shop</h3><p>Seu logo e seu nome no topo do app, seus serviços e preços por espécie e porte, com reajuste em um toque.</p></article>
+    </div>
+
+    <div class="fluxo">
+      <h3>Cada pet acompanhado do início ao fim</h3>
+      <ul class="etapas" aria-label="Etapas do atendimento">
+        <li><i style="background:#3B5BDB"></i>Agendado</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#7C3AED"></i>Confirmado</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#2563EB"></i>Check-in com foto</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#16A34A"></i>Em atendimento</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#22C55E"></i>Pronto</li><li class="seta" aria-hidden="true">→</li>
+        <li><i style="background:#98A2B3"></i>Recebido e entregue</li>
+      </ul>
+      <div class="confianca">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Dados protegidos</b>Conexão segura e cada negócio só acessa os próprios dados, de acordo com a LGPD.</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><b>Sem instalar nada</b>Abre no navegador do celular, Android ou iPhone, e vai para a tela inicial como um app.</span></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.5 3 5.2"/></svg><span><b>Feito com quem usa</b>Construído com profissionais de banho e tosa de Londrina e região, no piloto.</span></div>
       </div>
-      <div class="zap"><small>Mensagem pronta</small>Olá Carla! Lembrando do banho + tosa higiênica do Thor em 28/11 às 08:30. Confirma? 🐾</div>
-      <p class="piloto">Piloto com profissionais de Londrina e região · 30 dias grátis</p>
     </div>
   </div>
 </section>
 
-<!-- ============ SINAIS ============ -->
-<section class="sinais">
+<!-- ============ PILOTO ============ -->
+<section id="piloto" style="padding-bottom:40px">
   <div class="wrap">
-    <span class="kicker">Quando faz sentido chamar</span>
-    <h2 class="titulo">Os cenários que mais aparecem</h2>
-    <p class="intro">E o que costuma estar por trás de cada um.</p>
-    <div class="lista-sinais">
-      <div class="sinal">
-        <h3>A integração quebra e ninguém sabe onde</h3>
-        <p>Falta log, falta rastreio e o erro aparece dias depois, em outro sistema. O primeiro passo é tornar o fluxo visível.</p>
+    <div class="piloto-faixa">
+      <div class="selo-30" aria-hidden="true"><b>30</b><span>dias<br>grátis</span></div>
+      <div>
+        <h2>Tem pet shop ou trabalha com banho e tosa?</h2>
+        <p>Cadastre-se no piloto: 30 dias grátis e condições especiais na assinatura anual. Responda à pesquisa ou chame a gente no WhatsApp.</p>
       </div>
-      <div class="sinal">
-        <h3>Só uma pessoa sabe mexer</h3>
-        <p>O sistema funciona, mas o conhecimento não está escrito em lugar nenhum. Documentar é o que transforma risco em ativo.</p>
-      </div>
-      <div class="sinal">
-        <h3>O fornecedor mudou a API</h3>
-        <p>Quando a integração está grudada na regra de negócio, qualquer mudança externa afeta o processo. Uma camada no meio resolve.</p>
+      <div class="cta">
+        <a class="btn btn-vp" href="https://forms.gle/SfnMGTae2GZNxTL28" target="_blank" rel="noopener">Responder a pesquisa</a>
+        <a class="btn btn-ghost" href="https://wa.me/5543999511143?text=Ol%C3%A1%2C%20JDE%20Tecnologia!%20Vim%20pelo%20site%20da%20JDE%20e%20quero%20testar%20o%20VaptPet%20no%20meu%20neg%C3%B3cio%20de%20banho%20e%20tosa." target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ TECNOLOGIAS ============ -->
-<section>
-  <div class="wrap">
-    <span class="kicker">Tecnologias</span>
-    <h2 class="titulo">Do banco de dados à API</h2>
-    <p class="intro">Trabalhamos com o que a sua operação já usa e com o que faz sentido para o próximo passo.</p>
-    <div class="stack" aria-label="Tecnologias">
-      <span class="chip">Oracle Database</span>
-      <span class="chip">SQL e PL/SQL</span>
-      <span class="chip">Oracle APEX</span>
-      <span class="chip">ORDS</span>
-      <span class="chip">Oracle Forms e Reports</span>
-      <span class="chip">API REST</span>
-      <span class="chip">JSON</span>
-      <span class="chip">XML</span>
-      <span class="chip">PostgreSQL</span>
-      <span class="chip">MySQL</span>
-      <span class="chip">Microsoft SQL Server</span>
-      <span class="chip">Azure DevOps</span>
-      <span class="chip">Git</span>
+<!-- ============ CONSULTORIA (resumida) ============ -->
+<section id="consultoria" class="consultoria">
+  <div class="wrap cons-grid">
+    <div>
+      <span class="kicker">Consultoria em sistemas</span>
+      <h2 class="titulo">Seu sistema legado não precisa ser jogado fora.</h2>
+      <p class="intro">Mais de 20 anos em sistemas corporativos, com foco no ecossistema Oracle. Modernizamos em etapas, sem parar a operação nem reescrever o que já funciona.</p>
+      <div class="cta">
+        <button class="btn" data-abrir-form type="button">
+          Falar sobre um projeto
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div>
+      <div class="cons-lista">
+        <article class="cons"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></div><h3>Desenvolvimento de software</h3><p>Sistemas, rotinas e APIs sob medida, com código padronizado e documentado.</p></article>
+        <article class="cons"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6H5v12h4M15 6h4v12h-4M9 12h6"/></svg></div><h3>Integrações</h3><p>Camada entre sistemas com log, reprocessamento e tratamento de erro definidos.</p></article>
+        <article class="cons"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Migração e modernização</h3><p>Troca de motores antigos por interfaces documentadas, por etapas.</p></article>
+        <article class="cons"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></div><h3>Manutenção de legado</h3><p>Sustentação, versionamento e esteira de CI/CD para o que já roda.</p></article>
+      </div>
+      <div class="stack mini" aria-label="Tecnologias">
+        <span class="chip">Oracle · PL/SQL</span><span class="chip">APEX</span><span class="chip">ORDS</span><span class="chip">Forms e Reports</span><span class="chip">API REST · JSON · XML</span><span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">Azure DevOps · Git</span>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============ REDES ============ -->
-<section id="redes" class="sinais">
+<section id="redes">
   <div class="wrap">
     <span class="kicker">Redes</span>
     <h2 class="titulo">Acompanhe a JDE</h2>
-    <p class="intro">Dicas de integração, bastidores de projetos e novidades do VaptPet.</p>
+    <p class="intro">Novidades do VaptPet, bastidores do piloto e dicas de tecnologia.</p>
     <div class="redes">
       <a class="rede r-li" href="https://www.linkedin.com/company/jdetecnologia" target="_blank" rel="noopener" aria-label="LinkedIn: JDE Tecnologia (abre em nova aba)">
         <span class="rico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></span>
@@ -658,12 +765,22 @@ html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
 <section style="padding-top:24px">
   <div class="wrap">
     <div class="fechamento">
-      <h2>Conte o que está travando</h2>
-      <p>Uma conversa curta costuma ser suficiente para saber se dá para ajudar e por onde começar.</p>
-      <button class="btn" data-abrir-form type="button">
-        Enviar mensagem
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </button>
+      <h2>Por onde você quer começar?</h2>
+      <p>Dois caminhos, a mesma equipe.</p>
+      <div class="caminhos">
+        <div class="caminho pet">
+          <small>Para o seu pet shop</small>
+          <h3>VaptPet</h3>
+          <p>Agenda, atendimento, WhatsApp e Pix no celular. 30 dias grátis no piloto.</p>
+          <a class="btn" href="https://vaptpet.com.br/" target="_blank" rel="noopener">Conhecer o VaptPet</a>
+        </div>
+        <div class="caminho">
+          <small>Para a sua empresa</small>
+          <h3>Consultoria em sistemas</h3>
+          <p>Conte o que está travando. Uma conversa curta mostra por onde começar.</p>
+          <button class="btn" data-abrir-form type="button">Enviar mensagem</button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -683,7 +800,7 @@ html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
         </svg>
         <span><span class="nome">JDE</span><span class="desc"><i>_</i>TECNOLOGIA</span></span>
       </a>
-      <p>Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle. Seu sistema legado não precisa ser jogado fora.</p>
+      <p>Criadora do VaptPet, o app do banho e tosa, e consultoria em desenvolvimento, integração e modernização de sistemas.</p>
     </div>
     <div>
       <h4>Contato</h4>
@@ -692,13 +809,14 @@ html[data-tema="dark"] .topo-btn .dica{background:#1E293B}
       <p>Londrina, PR · Brasil</p>
     </div>
     <div>
-      <h4>Redes e produto</h4>
+      <h4>Produto e redes</h4>
+      <a href="https://vaptpet.com.br/" target="_blank" rel="noopener">VaptPet</a>
+      <a href="https://forms.gle/SfnMGTae2GZNxTL28" target="_blank" rel="noopener">Piloto VaptPet (pesquisa)</a>
       <a href="https://www.linkedin.com/company/jdetecnologia" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.instagram.com/jdetecnologia" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@jdetecnologiaoficial" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.facebook.com/jdetecnologia" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.threads.com/@jdetecnologia" target="_blank" rel="noopener">Threads</a>
-      <a href="https://vaptpet.com.br/" target="_blank" rel="noopener">VaptPet</a>
     </div>
     <div class="copy">
       <span>© 2026 JDE Tecnologia · Londrina, PR</span>
