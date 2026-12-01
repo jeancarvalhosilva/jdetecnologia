@@ -1,7 +1,7 @@
 {
   "name": "JDE Tecnologia",
   "short_name": "JDE",
-  "description": "Consultoria em desenvolvimento e integração de sistemas em ambiente Oracle",
+  "description": "Criadora do VaptPet e consultoria em desenvolvimento, integração e modernização de sistemas",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -9,26 +9,14 @@
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "favicon-32.png",
-      "sizes": "32x32",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "favicon-192.png",
+      "src": "icone-transp-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "favicon-512.png",
+      "src": "icone-transp-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "apple-touch-icon.png",
-      "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     }
