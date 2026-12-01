@@ -515,6 +515,46 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
 @media (max-width:900px){.agenda-tutor{grid-template-columns:auto minmax(0,1fr)}.ag-notif{grid-column:1/-1}}
 @media (max-width:560px){.agenda-tutor{grid-template-columns:1fr;padding:22px}}
 
+/* etiquetas da ficha no card (app) */
+.vp-etqs{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}
+.vp-etq{font-size:8.5px;font-weight:700;border-radius:999px;padding:1px 6px;white-space:nowrap;line-height:1.4}
+.vp-etq.perigo{background:#FDECEC;color:#9B1C1C}.vp-etq.atencao{background:#FFF1DB;color:#7A4100}
+
+/* painel do negócio (simulação, mesmo padrão do site do VaptPet) */
+.numeros-vp{margin-top:16px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:center;border:1px solid var(--vp-linha);border-radius:22px;padding:28px;background:rgba(0,0,0,.12)}
+.numeros-vp h3{font-family:Nunito,sans-serif;font-size:24px;font-weight:900;color:#F8FAFC;line-height:1.2;margin-bottom:10px}
+.numeros-vp h3 em{font-style:normal;color:#5FD8E4}
+.numeros-vp > div > p{font-size:14.5px;color:#C4D3DE}
+.numeros-vp ul.pm-lista{margin:16px 0 0!important;display:flex!important;flex-direction:column;gap:8px}
+.pm{background:#fff;border-radius:20px;padding:18px;color:#0F2942;font-family:Inter,system-ui,sans-serif;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+.pm-topo{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.pm-topo b{font-family:Nunito,sans-serif;font-size:17px;font-weight:900}
+.pm-seg{display:inline-grid;grid-template-columns:repeat(3,auto);background:#F5F7F9;border-radius:11px;padding:3px;gap:2px}
+.pm-seg button{border:0;background:none;font:600 12.5px Inter,sans-serif;color:#51627A;padding:6px 11px;border-radius:8px;cursor:pointer;min-height:32px}
+.pm-seg button[aria-pressed=true]{background:#fff;color:#0F2942;box-shadow:0 1px 3px rgba(15,41,66,.18)}
+.pm-seg button:focus-visible,.pm-col i:focus-visible{outline:2px solid #00B4C5;outline-offset:2px}
+.pm-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.pm-kpi{background:#F5F7F9;border-radius:12px;padding:10px}
+.pm-kpi small{display:block;font-size:11px;color:#51627A}
+.pm-kpi strong{display:block;font-family:Nunito,sans-serif;font-size:18px;font-weight:900;line-height:1.2;margin:2px 0;white-space:nowrap}
+.pm-var{font-size:11px;font-weight:700;white-space:nowrap}.pm-var.bom{color:#146C34}.pm-var.ruim{color:#B42318}
+.pm-tt{font-size:12.5px;font-weight:700;margin:14px 0 0}
+.pm-col{display:flex;align-items:flex-end;gap:5px;height:104px;border-bottom:1px solid #E3E8EE;padding-bottom:2px;margin-top:20px}
+.pm-col i{position:relative;flex:1;cursor:pointer;background:linear-gradient(180deg,#00B4C5,#0096A5);border-radius:5px 5px 2px 2px;height:var(--h);transform-origin:bottom;transform:scaleY(0);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.pm-col.on i{transform:scaleY(1)}
+.pm-col i b{font-style:normal;position:absolute;left:50%;top:-17px;transform:translateX(-50%);font-size:10.5px;font-weight:700;color:#0F2942}
+.pm-col i.sel{background:linear-gradient(180deg,#FF8466,#FF6B4A)}
+.pm-eixo{display:flex;justify-content:space-between;font-size:10.5px;color:#51627A;margin-top:5px}
+.pm-det{min-height:18px;font-size:12px;font-weight:600;margin-top:6px}
+.pm-bar{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.pm-bar .lin{display:grid;grid-template-columns:100px minmax(0,1fr) auto;align-items:center;gap:8px;font-size:12px}
+.pm-bar .tr{height:9px;border-radius:6px;background:#F5F7F9;overflow:hidden}
+.pm-bar .tr i{display:block;height:100%;border-radius:6px;width:var(--w);transition:width .5s ease}
+.vapt .pm .pm-ilu{font-size:11px;color:#51627A;font-style:italic;margin-top:10px;max-width:none}
+@media (max-width:900px){.numeros-vp{grid-template-columns:1fr}}
+@media (max-width:560px){.numeros-vp{padding:20px}.pm-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-bar .lin{grid-template-columns:86px minmax(0,1fr) auto}}
+@media (prefers-reduced-motion:reduce){.pm-col i,.pm-bar .tr i{transition:none}}
+
 /* piloto */
 .piloto-faixa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:linear-gradient(120deg,rgba(255,107,74,.10),rgba(0,180,197,.10));border:1px solid var(--linha);border-radius:24px;padding:30px 34px}
 .piloto-faixa .selo-30{width:104px;height:104px;border-radius:50%;background:#FF6B4A;color:#0F2942;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Nunito,sans-serif;transform:rotate(-6deg);box-shadow:0 14px 28px -10px rgba(255,107,74,.7);flex:none}
@@ -631,7 +671,7 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
           <div class="vp-kpis"><div><small>Atendidos</small><b>3 de 7</b></div><div><small>Previsto</small><b>R$ 485</b></div><div><small>Recebido</small><b>R$ 210</b></div></div>
           <div class="vp-ag a-pronto"><span class="h">08:30</span><span class="p"><b>Fred · Shih-tzu</b><small>Banho + tosa higiênica</small></span><span class="vp-pill">Pronto</span></div>
           <div class="vp-ag a-atend"><span class="h">09:00</span><span class="p"><b>Pipoca · Poodle</b><small>Tosa na tesoura</small></span><span class="vp-pill">Em atend.</span></div>
-          <div class="vp-ag a-conf"><span class="h">11:00</span><span class="p"><b>Bob · Golden</b><small>Banho + hidratação</small></span><span class="vp-pill">Confirmado</span></div>
+          <div class="vp-ag a-conf"><span class="h">11:00</span><span class="p"><b>Bob · Golden</b><small>Banho + hidratação</small><span class="vp-etqs"><span class="vp-etq perigo">⚠ Pode morder</span><span class="vp-etq atencao">Medroso</span></span></span><span class="vp-pill">Confirmado</span></div>
           <div class="vp-ag a-agen"><span class="h">14:00</span><span class="p"><b>Frida · Persa</b><small>Banho · em domicílio</small></span><span class="vp-pill">Agendado</span></div>
           <div class="vp-mais">+ Agendar</div>
         </div>
@@ -678,9 +718,49 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Agenda do dia numa tela</h3><p>Cor por status, alerta de atraso e o próximo passo em cada card. Cadastro com só 3 campos obrigatórios.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></div><h3>Tutor avisado no WhatsApp</h3><p>Mensagens prontas para confirmar o horário e avisar que o pet está pronto, com link para salvar na agenda. Você só toca em enviar.</p></article>
       <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></div><h3>Pix na hora</h3><p>QR Code e Pix copia e cola com o valor certo. Também dinheiro e cartão, e o caixa do dia fechado em um toque.</p></article>
-      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior.</p></article>
-      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Ficha e histórico do pet <span class="novo">Novo</span></h3><p>Alertas como “não tosar”, tosa preferida, vacinas e o histórico com frequência e gasto médio.</p></article>
+      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior. Toque no gráfico para ver o detalhe.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>A ficha vai junto com o pet <span class="novo">Novo</span></h3><p>Etiquetas no card do dia, como “pode morder” e “não tosar”, mais a tosa preferida e as observações. E o histórico com frequência e gasto médio.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div><h3>Com a cara do seu pet shop</h3><p>Seu logo e seu nome no topo do app, seus serviços e preços por espécie e porte, com reajuste em um toque.</p></article>
+    </div>
+
+    <div class="numeros-vp">
+      <div>
+        <h3>Seu negócio em números. <em>Seus preços em minutos.</em> <span class="novo">Novo</span></h3>
+        <p>O painel mostra como o banho e tosa está indo, e o dono ajusta serviços e preços sozinho, direto no celular.</p>
+        <ul class="pm-lista">
+          <li>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias</li>
+          <li>Comparação com o período anterior e toque no gráfico para ver o detalhe</li>
+          <li>Serviços mais vendidos e preço por espécie e porte, com reajuste em %</li>
+        </ul>
+      </div>
+      <div class="pm" id="pm">
+        <div class="pm-topo">
+          <b>Painel</b>
+          <div class="pm-seg" role="group" aria-label="Período do painel (simulação)">
+            <button type="button" data-p="7" aria-pressed="false">7 dias</button>
+            <button type="button" data-p="30" aria-pressed="true">30 dias</button>
+            <button type="button" data-p="90" aria-pressed="false">90 dias</button>
+          </div>
+        </div>
+        <div class="pm-kpis" aria-live="polite">
+          <div class="pm-kpi"><small>Faturamento</small><strong data-k="fat">R$ 4.280</strong><span class="pm-var bom" data-v="fat">▲ 12%</span></div>
+          <div class="pm-kpi"><small>Atendimentos</small><strong data-k="at">52</strong><span class="pm-var bom" data-v="at">▲ 8%</span></div>
+          <div class="pm-kpi"><small>Ticket médio</small><strong data-k="tm">R$ 82</strong><span class="pm-var bom" data-v="tm">▲ 4%</span></div>
+          <div class="pm-kpi"><small>Faltas</small><strong data-k="fa">3,8%</strong><span class="pm-var bom" data-v="fa">▼ 2%</span></div>
+        </div>
+        <div class="pm-tt" id="pm-tt">Atendimentos por semana</div>
+        <div class="pm-col" id="pm-col"></div>
+        <div class="pm-eixo" id="pm-eixo" aria-hidden="true"></div>
+        <div class="pm-det" id="pm-det" aria-live="polite"></div>
+        <div class="pm-bar" aria-label="Serviços mais vendidos">
+          <div class="pm-tt" style="margin-top:4px">Serviços mais vendidos</div>
+          <div class="lin"><span>Banho</span><span class="tr"><i style="--w:100%;background:#00B4C5"></i></span><b>24</b></div>
+          <div class="lin"><span>Banho + tosa</span><span class="tr"><i style="--w:70%;background:#FF6B4A"></i></span><b>17</b></div>
+          <div class="lin"><span>Tosa higiênica</span><span class="tr"><i style="--w:42%;background:#0F2942"></i></span><b>10</b></div>
+          <div class="lin"><span>Hidratação</span><span class="tr"><i style="--w:25%;background:#7C5CBF"></i></span><b>6</b></div>
+        </div>
+        <p class="pm-ilu">Dados ilustrativos. Troque o período e toque nas barras.</p>
+      </div>
     </div>
 
     <div class="agenda-tutor">
@@ -1034,6 +1114,41 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
   addEventListener('scroll', function(){ if (!pendente) { pendente = true; requestAnimationFrame(rolar); } }, { passive: true });
   addEventListener('resize', rolar);
   rolar();
+})();
+</script>
+<script>
+/* Painel do VaptPet (simulação) */
+(function(){
+  var pm=document.getElementById('pm'); if(!pm) return;
+  var col=document.getElementById('pm-col'), eixo=document.getElementById('pm-eixo'), det=document.getElementById('pm-det'), tt=document.getElementById('pm-tt');
+  var PER={
+    '7':{fat:['R$ 1.060','▲ 6%'],at:['13','▲ 8%'],tm:['R$ 82','▼ 2%',1],fa:['3,1%','▼ 1%'],col:[2,1,3,2,1,2,2],eixo:['ter','qua','qui','sex','sáb','dom','seg'],lab:['Terça','Quarta','Quinta','Sexta','Sábado','Domingo','Segunda'],tit:'Atendimentos por dia',sv:[6,4,2,1]},
+    '30':{fat:['R$ 4.280','▲ 12%'],at:['52','▲ 8%'],tm:['R$ 82','▲ 4%'],fa:['3,8%','▼ 2%'],col:[10,12,11,13,6],eixo:['sem 1','sem 2','sem 3','sem 4','sem 5'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5'],tit:'Atendimentos por semana',sv:[24,17,10,6]},
+    '90':{fat:['R$ 12.640','▲ 18%'],at:['154','▲ 15%'],tm:['R$ 82','▲ 3%'],fa:['4,2%','▲ 1%',1],col:[9,10,11,12,11,12,13,12,14,13,12,15,10],eixo:['set','out','nov'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5','Semana 6','Semana 7','Semana 8','Semana 9','Semana 10','Semana 11','Semana 12','Semana 13'],tit:'Atendimentos por semana',sv:[71,48,26,15]}
+  };
+  function painel(k){
+    var d=PER[k], mx=Math.max.apply(null,d.col), smx=Math.max.apply(null,d.sv);
+    ['fat','at','tm','fa'].forEach(function(c){
+      pm.querySelector('[data-k='+c+']').textContent=d[c][0];
+      var v=pm.querySelector('[data-v='+c+']'); v.textContent=d[c][1]; v.className='pm-var '+(d[c][2]?'ruim':'bom');
+    });
+    tt.textContent=d.tit; det.textContent=''; col.innerHTML=''; eixo.innerHTML='';
+    d.col.forEach(function(n,j){
+      var i=document.createElement('i'); i.style.setProperty('--h',Math.round(n/mx*100)+'%');
+      var b=document.createElement('b'); b.textContent=n; i.appendChild(b);
+      i.setAttribute('role','button'); i.tabIndex=0; i.setAttribute('aria-label',d.lab[j]+': '+n+' atendimentos');
+      var mostra=function(){col.querySelectorAll('i').forEach(function(x){x.classList.remove('sel')}); i.classList.add('sel'); det.textContent=d.lab[j]+': '+n+(n===1?' atendimento':' atendimentos')};
+      i.addEventListener('click',mostra);
+      i.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();mostra()}});
+      col.appendChild(i);
+    });
+    d.eixo.forEach(function(t){var s=document.createElement('span'); s.textContent=t; eixo.appendChild(s)});
+    pm.querySelectorAll('.pm-bar .lin').forEach(function(l,j){l.querySelector('b').textContent=d.sv[j]; l.querySelector('.tr i').style.setProperty('--w',Math.round(d.sv[j]/smx*100)+'%')});
+    pm.querySelectorAll('.pm-seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===k?'true':'false')});
+    col.classList.remove('on'); void col.offsetWidth; requestAnimationFrame(function(){col.classList.add('on')});
+  }
+  pm.querySelectorAll('.pm-seg button').forEach(function(b){b.addEventListener('click',function(){painel(b.dataset.p)})});
+  painel('30');
 })();
 </script>
 </body>
