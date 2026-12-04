@@ -434,9 +434,13 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
 .vp-cel{position:absolute;right:0;top:0;width:57%;border-radius:40px;background:#0F2942;padding:10px;box-shadow:0 30px 60px -20px rgba(15,41,66,.55);z-index:1}
 .vp-tela{border-radius:31px;background:#F5F7F9;padding:16px 12px 14px;display:flex;flex-direction:column;gap:8px;font-family:Inter,system-ui,sans-serif;color:#0F2942}
 .vp-cab{display:flex;align-items:center;justify-content:space-between;gap:6px}
-.vp-est{display:flex;align-items:center;gap:6px;min-width:0}
+.vp-est{display:flex;align-items:center;gap:6px;min-width:0;background:#fff;border:1px solid #E3E8EE;border-radius:11px;padding:3px 5px 3px 3px;color:#51627A}
+.vp-etx{display:flex;flex-direction:column;gap:1px;min-width:0}
+.vp-sub{display:inline-flex;align-items:center;gap:3px;font-size:8.5px;font-weight:600;color:#00707B;white-space:nowrap}
+.vp-sub svg,.vp-est > svg{fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.vp-sub svg{width:9px;height:9px}.vp-est > svg{width:11px;height:11px}
 .vp-tile{width:32px;height:32px;border-radius:8px;border:1px solid #B8E8ED;background:#E0F6F8;color:#005A63;display:grid;place-items:center;font-family:Nunito,sans-serif;font-weight:900;font-size:11.5px;flex:none}
-.vp-nome{font-family:Nunito,sans-serif;font-weight:800;font-size:12px;line-height:1.15;max-width:88px}
+.vp-nome{font-family:Nunito,sans-serif;font-weight:800;font-size:11.5px;line-height:1.15;max-width:84px}
 .vp-mk{display:flex;align-items:center;gap:3px;font-family:Nunito,sans-serif;font-size:13px;font-weight:700;flex:none}
 .vp-mk img{width:18px;height:auto}
 .vp-mk b{font-weight:900}
@@ -555,6 +559,30 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
 @media (max-width:560px){.numeros-vp{padding:20px}.pm-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-bar .lin{grid-template-columns:86px minmax(0,1fr) auto}}
 @media (prefers-reduced-motion:reduce){.pm-col i,.pm-bar .tr i{transition:none}}
 
+.pm-cli{margin-top:14px;border-top:1px solid #E3E8EE;padding-top:12px}
+.pm-cli .pm-tt{margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+.pm-cli .pm-tt span{font-weight:500;color:#51627A}
+.cli-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cli-tile{display:flex;flex-direction:column;gap:1px;padding:8px 9px;border-radius:11px;background:#F5F7F9;border:1px solid #E3E8EE;text-align:left;font:inherit;color:#0F2942;min-width:0}
+button.cli-tile{cursor:pointer}
+button.cli-tile:focus-visible{outline:2px solid #00B4C5;outline-offset:2px}
+.cli-tile.alerta{background:#FDECEC;border-color:#F3C4BD;color:#9B1C1C}
+.cli-tile b{font-family:Nunito,sans-serif;font-size:19px;font-weight:900;line-height:1.1}
+.cli-tile span,.cli-tile small{font-size:11px;color:#51627A}
+.cli-tile.alerta span{color:#9B1C1C}
+.cli-tile u{font-size:11px;font-weight:700}
+.sumidos{margin-top:6px;border:1px solid #E3E8EE;border-radius:11px;overflow:hidden}
+.sumidos[hidden]{display:none}
+.sumidos div{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;font-size:12px;border-bottom:1px solid #E3E8EE}
+.sumidos div span{color:#51627A;white-space:nowrap}
+.sumidos p{margin:0;padding:6px 10px;font-size:11px;color:#51627A;max-width:none}
+.cli-freq{font-size:12px;margin:8px 0 0;color:#0F2942;max-width:none}
+.cli-freq span{color:#51627A}
+.vapt .pm .cli-freq{font-size:12px;color:#0F2942;max-width:none}
+.vapt .pm .sumidos p{font-size:11px;max-width:none}
+.pm-cli b,.sumidos div b{font-weight:800}
+.sumidos div b span{font-weight:400}
+
 /* piloto */
 .piloto-faixa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px;align-items:center;background:linear-gradient(120deg,rgba(255,107,74,.10),rgba(0,180,197,.10));border:1px solid var(--linha);border-radius:24px;padding:30px 34px}
 .piloto-faixa .selo-30{width:104px;height:104px;border-radius:50%;background:#FF6B4A;color:#0F2942;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Nunito,sans-serif;transform:rotate(-6deg);box-shadow:0 14px 28px -10px rgba(255,107,74,.7);flex:none}
@@ -663,9 +691,9 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
       <div class="no-chip c2" aria-hidden="true"><i style="background:rgba(37,211,102,.14);color:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></i><span><b>WhatsApp</b><small>tutor avisado</small></span></div>
       <div class="no-chip c3" aria-hidden="true"><i style="background:rgba(139,92,246,.14);color:var(--violeta)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></i><span><b>Pix</b><small>QR Code na hora</small></span></div>
 
-      <div class="vp-cel" role="img" aria-label="Tela Hoje do app VaptPet: logo e nome do pet shop no topo, indicadores do dia e atendimentos por status">
+      <div class="vp-cel" role="img" aria-label="Tela Hoje do app VaptPet: logo e nome do pet shop no topo com acesso às Configurações, indicadores do dia e atendimentos por status">
         <div class="vp-tela" aria-hidden="true">
-          <div class="vp-cab"><span class="vp-est"><span class="vp-tile">EP</span><span class="vp-nome">Espaço Patinhas</span></span><span class="vp-mk"><img src="vaptpet-simbolo.png" alt=""><span>Vapt<b>Pet</b></span></span></div>
+          <div class="vp-cab"><span class="vp-est"><span class="vp-tile">EP</span><span class="vp-etx"><span class="vp-nome">Espaço Patinhas</span><span class="vp-sub"><svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>Configurações</span></span><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span><span class="vp-mk"><img src="vaptpet-simbolo.png" alt=""><span>Vapt<b>Pet</b></span></span></div>
           <div class="vp-data"><span>terça-feira, 1 de dezembro</span><span class="vp-sinc">Sincronizado</span></div>
           <div class="vp-hoje">Hoje</div>
           <div class="vp-kpis"><div><small>Atendidos</small><b>3 de 7</b></div><div><small>Previsto</small><b>R$ 485</b></div><div><small>Recebido</small><b>R$ 210</b></div></div>
@@ -718,18 +746,19 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Agenda do dia numa tela</h3><p>Cor por status, alerta de atraso e o próximo passo em cada card. Cadastro com só 3 campos obrigatórios.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></svg></div><h3>Tutor avisado no WhatsApp</h3><p>Mensagens prontas para confirmar o horário e avisar que o pet está pronto, com link para salvar na agenda. Você só toca em enviar.</p></article>
       <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM17 20h4v-3"/></svg></div><h3>Pix na hora</h3><p>QR Code e Pix copia e cola com o valor certo. Também dinheiro e cartão, e o caixa do dia fechado em um toque.</p></article>
-      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior. Toque no gráfico para ver o detalhe.</p></article>
+      <article class="rec"><div class="ri coral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Painel do negócio <span class="novo">Novo</span></h3><p>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias, comparados com o período anterior. E os clientes que sumiram, para chamar de volta.</p></article>
       <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>A ficha vai junto com o pet <span class="novo">Novo</span></h3><p>Etiquetas no card do dia, como “pode morder” e “não tosar”, mais a tosa preferida e as observações. E o histórico com frequência e gasto médio.</p></article>
-      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div><h3>Com a cara do seu pet shop</h3><p>Seu logo e seu nome no topo do app, seus serviços e preços por espécie e porte, com reajuste em um toque.</p></article>
+      <article class="rec"><div class="ri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div><h3>Com a cara do seu pet shop</h3><p>Seu logo e seu nome no topo do app, com um toque para as Configurações. Seus serviços e preços por espécie e porte, com reajuste em um toque.</p></article>
     </div>
 
     <div class="numeros-vp">
       <div>
         <h3>Seu negócio em números. <em>Seus preços em minutos.</em> <span class="novo">Novo</span></h3>
-        <p>O painel mostra como o banho e tosa está indo, e o dono ajusta serviços e preços sozinho, direto no celular.</p>
+        <p>O painel mostra como o banho e tosa está indo e quais clientes sumiram, e o dono ajusta serviços e preços sozinho, direto no celular.</p>
         <ul class="pm-lista">
           <li>Faturamento, atendimentos, ticket médio e faltas em 7, 30 ou 90 dias</li>
           <li>Comparação com o período anterior e toque no gráfico para ver o detalhe</li>
+          <li>Clientes ativos, novos e sumidos há mais de 60 dias, com atalho para chamar o tutor no WhatsApp <span class="novo">Novo</span></li>
           <li>Serviços mais vendidos e preço por espécie e porte, com reajuste em %</li>
         </ul>
       </div>
@@ -752,6 +781,21 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
         <div class="pm-col" id="pm-col"></div>
         <div class="pm-eixo" id="pm-eixo" aria-hidden="true"></div>
         <div class="pm-det" id="pm-det" aria-live="polite"></div>
+        <div class="pm-cli">
+          <div class="pm-tt">Clientes <span>cada pet conta como um cliente</span></div>
+          <div class="cli-tiles">
+            <div class="cli-tile"><b>38</b><span>ativos</span><small>em 60 dias</small></div>
+            <div class="cli-tile"><b data-c="nv">9</b><span>novos</span><small class="pm-var bom" data-c="nvv">▲ 3</small></div>
+            <button type="button" class="cli-tile alerta" id="pm-ver-sumidos" aria-expanded="false" aria-controls="pm-sumidos"><b>3</b><span>sumidos</span><u>Ver quem</u></button>
+          </div>
+          <div class="sumidos" id="pm-sumidos" hidden>
+            <div><b>Thor <span style="font-weight:400">· Ana</span></b><span>há 74 dias</span></div>
+            <div><b>Mel <span style="font-weight:400">· Carla</span></b><span>há 68 dias</span></div>
+            <div><b>Luna <span style="font-weight:400">· Paulo</span></b><span>há 63 dias</span></div>
+            <p>Toque para abrir a ficha e chamar o tutor no WhatsApp.</p>
+          </div>
+          <p class="cli-freq"><b data-c="vpp">1,4</b> visitas por pet no período <span>· volta a cada 18 dias em média</span></p>
+        </div>
         <div class="pm-bar" aria-label="Serviços mais vendidos">
           <div class="pm-tt" style="margin-top:4px">Serviços mais vendidos</div>
           <div class="lin"><span>Banho</span><span class="tr"><i style="--w:100%;background:#00B4C5"></i></span><b>24</b></div>
@@ -759,7 +803,7 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
           <div class="lin"><span>Tosa higiênica</span><span class="tr"><i style="--w:42%;background:#0F2942"></i></span><b>10</b></div>
           <div class="lin"><span>Hidratação</span><span class="tr"><i style="--w:25%;background:#7C5CBF"></i></span><b>6</b></div>
         </div>
-        <p class="pm-ilu">Dados ilustrativos. Troque o período e toque nas barras.</p>
+        <p class="pm-ilu">Dados ilustrativos. Troque o período, toque nas barras e em “sumidos”.</p>
       </div>
     </div>
 
@@ -1122,9 +1166,9 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
   var pm=document.getElementById('pm'); if(!pm) return;
   var col=document.getElementById('pm-col'), eixo=document.getElementById('pm-eixo'), det=document.getElementById('pm-det'), tt=document.getElementById('pm-tt');
   var PER={
-    '7':{fat:['R$ 1.060','▲ 6%'],at:['13','▲ 8%'],tm:['R$ 82','▼ 2%',1],fa:['3,1%','▼ 1%'],col:[2,1,3,2,1,2,2],eixo:['ter','qua','qui','sex','sáb','dom','seg'],lab:['Terça','Quarta','Quinta','Sexta','Sábado','Domingo','Segunda'],tit:'Atendimentos por dia',sv:[6,4,2,1]},
-    '30':{fat:['R$ 4.280','▲ 12%'],at:['52','▲ 8%'],tm:['R$ 82','▲ 4%'],fa:['3,8%','▼ 2%'],col:[10,12,11,13,6],eixo:['sem 1','sem 2','sem 3','sem 4','sem 5'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5'],tit:'Atendimentos por semana',sv:[24,17,10,6]},
-    '90':{fat:['R$ 12.640','▲ 18%'],at:['154','▲ 15%'],tm:['R$ 82','▲ 3%'],fa:['4,2%','▲ 1%',1],col:[9,10,11,12,11,12,13,12,14,13,12,15,10],eixo:['set','out','nov'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5','Semana 6','Semana 7','Semana 8','Semana 9','Semana 10','Semana 11','Semana 12','Semana 13'],tit:'Atendimentos por semana',sv:[71,48,26,15]}
+    '7':{fat:['R$ 1.060','▲ 6%'],at:['13','▲ 8%'],tm:['R$ 82','▼ 2%',1],fa:['3,1%','▼ 1%'],col:[2,1,3,2,1,2,2],eixo:['ter','qua','qui','sex','sáb','dom','seg'],lab:['Terça','Quarta','Quinta','Sexta','Sábado','Domingo','Segunda'],tit:'Atendimentos por dia',sv:[6,4,2,1],nv:['2','▲ 1'],vpp:'1,1'},
+    '30':{fat:['R$ 4.280','▲ 12%'],at:['52','▲ 8%'],tm:['R$ 82','▲ 4%'],fa:['3,8%','▼ 2%'],col:[10,12,11,13,6],eixo:['sem 1','sem 2','sem 3','sem 4','sem 5'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5'],tit:'Atendimentos por semana',sv:[24,17,10,6],nv:['9','▲ 3'],vpp:'1,4'},
+    '90':{fat:['R$ 12.640','▲ 18%'],at:['154','▲ 15%'],tm:['R$ 82','▲ 3%'],fa:['4,2%','▲ 1%',1],col:[9,10,11,12,11,12,13,12,14,13,12,15,10],eixo:['set','out','nov'],lab:['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5','Semana 6','Semana 7','Semana 8','Semana 9','Semana 10','Semana 11','Semana 12','Semana 13'],tit:'Atendimentos por semana',sv:[71,48,26,15],nv:['21','▲ 6'],vpp:'3,1'}
   };
   function painel(k){
     var d=PER[k], mx=Math.max.apply(null,d.col), smx=Math.max.apply(null,d.sv);
@@ -1132,6 +1176,7 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
       pm.querySelector('[data-k='+c+']').textContent=d[c][0];
       var v=pm.querySelector('[data-v='+c+']'); v.textContent=d[c][1]; v.className='pm-var '+(d[c][2]?'ruim':'bom');
     });
+    pm.querySelector('[data-c=nv]').textContent=d.nv[0]; pm.querySelector('[data-c=nvv]').textContent=d.nv[1]; pm.querySelector('[data-c=vpp]').textContent=d.vpp;
     tt.textContent=d.tit; det.textContent=''; col.innerHTML=''; eixo.innerHTML='';
     d.col.forEach(function(n,j){
       var i=document.createElement('i'); i.style.setProperty('--h',Math.round(n/mx*100)+'%');
@@ -1149,6 +1194,8 @@ html[data-tema="dark"] .btn-vp:hover{background:#FF8466;border-color:#FF8466;col
   }
   pm.querySelectorAll('.pm-seg button').forEach(function(b){b.addEventListener('click',function(){painel(b.dataset.p)})});
   painel('30');
+  var vs=document.getElementById('pm-ver-sumidos'), ls=document.getElementById('pm-sumidos');
+  vs.addEventListener('click',function(){var ab=ls.hidden; ls.hidden=!ab; vs.setAttribute('aria-expanded',ab?'true':'false'); vs.querySelector('u').textContent=ab?'Ocultar':'Ver quem'});
 })();
 </script>
 </body>
