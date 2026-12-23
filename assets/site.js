@@ -14,6 +14,11 @@
   /* contatos pelo WhatsApp no Google Analytics (o formulário já registra o dele) */
   qs('[data-lead]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','generate_lead',{method:a.dataset.lead})}catch(e){}})});
 
+  /* rodapé: a luz dos cartões acompanha o ponteiro; copiar e-mail */
+  qs('#fale>div').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')},{passive:true})});
+  $('cop').addEventListener('click',function(){var b=this,foi=function(ok){b.classList.toggle('foi',ok);b.setAttribute('aria-label',ok?'E-mail copiado':'Não foi possível copiar');setTimeout(function(){b.classList.remove('foi');b.setAttribute('aria-label','Copiar e-mail')},2200)};
+    if(navigator.clipboard)navigator.clipboard.writeText('contato@jdetecnologia.com.br').then(function(){foi(true)},function(){foi(false)});else foi(false)});
+
   /* cena em laço: só roda na tela, para no botão */
   function roteiro(el,preparar,passos){
     var visto=false,parado=false,btn=q('.pausa',el);
@@ -32,19 +37,6 @@
     var lg=q('.topo .marca svg'),lp=qs('path',lg),lc=qs('circle',lg);
     lp.forEach(function(p,k){p.style.opacity=0;setTimeout(function(){p.style.opacity=1;desenha(p,{duration:.45,ease:'easeOut'})},420+k*160)});
     lc.forEach(function(c,k){c.style.transformBox='fill-box';c.style.transformOrigin='center';A(c,{scale:[0,1]},{type:'spring',stiffness:320,damping:15,delay:[.15,.3,.85][k]})});
-
-    /* abertura: o símbolo se monta uma vez; depois os sinais correm até o pet */
-    var s=$('simb'),la=$('la'),lb=$('lb'),k1=q('.k1',s),k2=q('.k2',s),k3=q('.k3',s),pago=q('em',k3),valor=$('valor'),hub=q('.hub',s);
-    A(q('.na',s),{scale:[0,1]},Object.assign({delay:.1},mola));A(q('.nb',s),{scale:[0,1]},Object.assign({delay:.25},mola));A(hub,{scale:[.6,1],opacity:[0,1]},{type:'spring',stiffness:130,damping:17,delay:.45});
-    desenha(la,{duration:.7,ease:'easeInOut'});desenha(lb,{duration:.7,ease:'easeInOut',delay:.15});
-    var corre=function(linha,ponto){var n=linha.getTotalLength();return A(60,n*.42,{duration:.75,ease:'easeInOut',onUpdate:function(v){var p=linha.getPointAtLength(v);ponto.setAttribute('cx',p.x);ponto.setAttribute('cy',p.y);ponto.setAttribute('opacity',1)},onComplete:function(){ponto.setAttribute('opacity',0);A(hub,{scale:[1,1.025,1]},{duration:.4})}})};
-    roteiro(s,function(sai){if(sai)[k1,k2,k3].forEach(some);else [k1,k2,k3].forEach(function(e){e.style.opacity=0})},async function(p){
-      valor.textContent='R$ 0';pago.style.opacity=0;await p(700);
-      entra(k1,-24,0);await p(450);corre(la,$('pa'));await p(1250);
-      entra(k2,-24,0);await p(450);corre(lb,$('pb'));await p(1150);
-      entra(k3,34,14);A(0,85,{duration:.9,ease:'easeOut',onUpdate:function(v){valor.textContent='R$ '+Math.round(v)}});await p(1050);
-      A(pago,{opacity:[0,1],scale:[.3,1]},{type:'spring',stiffness:420,damping:14});await p(4200);
-    });
 
     /* integração: um pedido passa, o outro falha, é registrado e reenviado */
     var pt=$('ponte'),log=qs('.log li',pt),novo=q('.novo',pt),deitado=function(){return $('v1').offsetWidth>$('v1').offsetHeight};
@@ -71,7 +63,7 @@
     qs('[data-arte]').forEach(function(e){M.inView(e,function(){ARTE[e.dataset.arte](e);return function(){}},{amount:.6})});
 
     /* blocos entram em sequência; só o que ainda não foi visto */
-    [['.vp-g>li'],['.nums li','.nums'],['.srv>li'],['.novo-l>*','.novo-l'],['.dois>div','.dois']].forEach(function(g){
+    [['.vp-g>li'],['.nums li','.nums'],['.srv>li'],['.novo-l>*','.novo-l'],['#fale>div','#fale'],['.dois>div','.dois']].forEach(function(g){
       var its=qs(g[0]).filter(function(e){return e.getBoundingClientRect().top>innerHeight});its.forEach(function(e){e.style.opacity=0});
       var mostra=function(l){A(l,{opacity:[0,1],y:[28,0]},{type:'spring',stiffness:120,damping:20,delay:M.stagger(.09)})};
       if(!its.length)return;if(g[1])M.inView(g[1],function(){mostra(its)},{amount:.15});else its.forEach(function(e){M.inView(e,function(){mostra([e])},{amount:.12})});
@@ -83,10 +75,15 @@
     var linha=q('.linha',sc);
     M.scroll(function(v){linha.style.transform='scaleY('+v+')';var y=linha.offsetTop+linha.offsetHeight*v,topo=sc.getBoundingClientRect().top;pts.forEach(function(e,k){var r=e.getBoundingClientRect();acende(k,r.top-topo<=y+(k===0?20:2)&&v>0||v>=.995)})},{target:sc,offset:['start 0.65','end 0.75']});
 
-    /* o símbolo da abertura acompanha o mouse, em camadas */
-    if(matchMedia('(hover:hover)').matches){var camadas=[[hub,10],[k1,-16],[k2,-16],[k3,-24]];
-      q('.hero').addEventListener('pointermove',function(ev){var r=s.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;camadas.forEach(function(c){c[0].style.transition='translate .5s cubic-bezier(.2,.75,.15,1)';c[0].style.translate=Math.max(-1,Math.min(1,x))*c[1]+'px '+Math.max(-1,Math.min(1,y))*c[1]+'px'})},{passive:true})}
-
+    /* logo do VaptPet: surge da direita correndo e deixa o rastro (a mesma lógica do vaptpet.com.br).
+       Quem é observado é a moldura parada: o próprio logo sai da tela durante a corrida. */
+    var vm=$('vp-m'),vi=qs('.ras i',vm),vu=qs('.ras u',vm),vc=[];vm.style.opacity=0;
+    M.inView('#vp-w',function(){
+      vc=[A(vm,{opacity:[0,1]},{duration:.1,delay:.1}),A(vm,{x:[$('vp-w').offsetWidth*.85,0],skewX:[18,0]},{type:'spring',stiffness:85,damping:15,delay:.1}),
+        A(vi,{scaleX:[.3,3,2.4,1],opacity:[0,1,1,.9]},{duration:1.7,times:[0,.3,.6,1],ease:'easeOut',delay:M.stagger(.06,{startDelay:.1})}),
+        A(vu,{x:[-40,320],opacity:[0,1,0]},{duration:1.3,ease:'easeOut',delay:M.stagger(.16,{startDelay:2.6}),repeat:Infinity,repeatDelay:3})];
+      return function(){vc.forEach(function(c){c.stop()});vm.style.opacity=0};
+    },{margin:'0px 0px -20% 0px',amount:.8});
     var foto=q('.com>img');M.scroll(A(foto,{y:[-46,46]},{ease:'linear'}),{target:foto.parentNode,offset:['start end','end start']});
     M.hover('.btn,.carr a',function(e){A(e,{scale:1.025},{type:'spring',stiffness:400,damping:20});return function(){A(e,{scale:1},{type:'spring',stiffness:400,damping:20})}});
     M.press('.btn,.setas button',function(e){A(e,{scale:.96},{duration:.12});return function(){A(e,{scale:1},{type:'spring',stiffness:420,damping:16})}});
