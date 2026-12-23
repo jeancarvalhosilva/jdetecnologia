@@ -12,7 +12,7 @@
   tb.addEventListener('click',function(){scrollTo({top:0,behavior:reduz?'auto':'smooth'});q('.marca').focus({preventScroll:true})});
 
   /* contatos pelo WhatsApp no Google Analytics (o formulário já registra o dele) */
-  qs('[data-lead]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','generate_lead',{method:a.dataset.lead})}catch(e){}})});
+  qs('[data-lead]').forEach(function(a){a.addEventListener('click',function(){window.jdeMede&&jdeMede('generate_lead',{method:a.dataset.lead})})});
 
   /* rodapé: a luz dos cartões acompanha o ponteiro; copiar e-mail */
   qs('#fale>div,#btn-vp,.bx').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')},{passive:true})});
@@ -123,12 +123,22 @@
   var raiz = document.documentElement;
 
   /* tema claro/escuro */
-  var btnTema = document.getElementById('tema');
-  btnTema.addEventListener('click', function(){
-    var novo = raiz.getAttribute('data-tema') === 'dark' ? 'light' : 'dark';
-    raiz.setAttribute('data-tema', novo);
-    try{ localStorage.setItem('jde-tema', novo); }catch(e){}
+  document.querySelectorAll('#tema,[data-tema-troca]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var novo = raiz.getAttribute('data-tema') === 'dark' ? 'light' : 'dark';
+      raiz.setAttribute('data-tema', novo);
+      try{ localStorage.setItem('jde-tema', novo); }catch(e){}
+    });
   });
+
+  /* menu do celular */
+  var bm = document.getElementById('abre-menu'), menu = document.getElementById('menu');
+  function abreMenu(on){ menu.classList.toggle('aberto', on); bm.setAttribute('aria-expanded', on); bm.setAttribute('aria-label', on ? 'Fechar menu' : 'Menu'); }
+  bm.addEventListener('click', function(){ abreMenu(bm.getAttribute('aria-expanded') !== 'true'); });
+  menu.addEventListener('click', function(e){ if(e.target.closest('a')) abreMenu(false); });
+  document.addEventListener('click', function(e){ if(!e.target.closest('#topo')) abreMenu(false); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.classList.contains('aberto')){ abreMenu(false); bm.focus(); } });
+  document.getElementById('topo').addEventListener('focusout', function(e){ if(e.relatedTarget && !e.relatedTarget.closest('#topo')) abreMenu(false); });
 
   /* modal */
   var modal = document.getElementById('modal-contato');
@@ -140,7 +150,15 @@
   var ultimoFoco = null;
 
   function mostrarErro(msg){ erro.textContent = msg; erro.classList.add('ativo'); }
-  function limparErro(){ erro.textContent = ''; erro.classList.remove('ativo'); }
+  var campos = ['nome', 'email', 'empresa', 'mensagem'];
+  function erroCampo(nome, msg){
+    var c = form[nome];
+    document.getElementById('erro-' + nome).textContent = msg || '';
+    if(msg){ c.setAttribute('aria-invalid', 'true'); c.setAttribute('aria-describedby', 'erro-' + nome); }
+    else { c.removeAttribute('aria-invalid'); c.removeAttribute('aria-describedby'); }
+  }
+  function limparErro(){ erro.textContent = ''; erro.classList.remove('ativo'); campos.forEach(function(n){ erroCampo(n); }); }
+  campos.forEach(function(n){ form[n].addEventListener('input', function(){ if(form[n].hasAttribute('aria-invalid')) erroCampo(n); }); });
 
   function abrir(){
     ultimoFoco = document.activeElement;
@@ -174,16 +192,20 @@
   var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var padraoPerigoso = /<script|javascript:|onerror=|onload=|<iframe/i;
 
+  /* marca cada campo com o próprio erro e devolve o primeiro inválido */
   function validar(){
-    var nome = form.nome.value.trim();
-    var email = form.email.value.trim();
-    var empresa = form.empresa.value.trim();
-    var mensagem = form.mensagem.value.trim();
-
-    if(!nome || !email || !mensagem) return 'Preencha nome, e-mail e mensagem.';
-    if(!emailOk.test(email)) return 'Informe um e-mail válido.';
-    if(padraoPerigoso.test(nome + email + empresa + mensagem)) return 'Algum campo contém conteúdo não permitido.';
-    return null;
+    var v = {}, primeiro = null;
+    campos.forEach(function(n){ v[n] = form[n].value.trim(); });
+    var e = {
+      nome: !v.nome && 'Escreva o seu nome.',
+      email: !v.email ? 'Escreva o seu e-mail.' : !emailOk.test(v.email) && 'Confira o e-mail. Exemplo: nome@empresa.com',
+      mensagem: !v.mensagem && 'Escreva a sua mensagem.'
+    };
+    campos.forEach(function(n){
+      var msg = e[n] || (padraoPerigoso.test(v[n]) && 'Este campo contém conteúdo não permitido.');
+      if(msg){ erroCampo(n, msg); primeiro = primeiro || form[n]; }
+    });
+    return primeiro;
   }
 
   /* envio para o Formspree sem recarregar a página */
@@ -192,7 +214,7 @@
     limparErro();
 
     var problema = validar();
-    if(problema){ mostrarErro(problema); return; }
+    if(problema){ problema.focus(); return; }
 
     btn.disabled = true;
     btn.textContent = 'Enviando...';
@@ -207,7 +229,7 @@
       return r.json().catch(function(){ return {}; });
     })
     .then(function(){
-      try{ gtag('event', 'generate_lead', { method: 'formulario_site' }); }catch(e){}
+      if(window.jdeMede) jdeMede('generate_lead', { method: 'formulario_site' });
       blocoForm.style.display = 'none';
       sucesso.classList.add('ativo');
       form.reset();
