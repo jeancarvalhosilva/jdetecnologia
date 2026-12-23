@@ -2,9 +2,11 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://formspree.io https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action 'self' https://formspree.io; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JDE Tecnologia · Criadora do VaptPet e consultoria em sistemas</title>
-<meta name="description" content="JDE Tecnologia, criadora do VaptPet: o app feito só para banho e tosa: agenda, tutor avisado no WhatsApp, lembrete na agenda do cliente, Pix na hora e caixa no celular. Também fazemos consultoria em desenvolvimento, integrações e modernização de sistemas legados. Londrina, PR.">
+<meta name="description" content="Criadora do VaptPet, o app para banho e tosa, e consultoria em sistemas: desenvolvimento, integrações e modernização de legado em Londrina, PR.">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jdetecnologia.com.br/">
@@ -31,26 +33,9 @@
 <meta name="twitter:image" content="https://jdetecnologia.com.br/assets/og-v4.jpg">
 
 <link rel="preload" href="assets/fontes/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=2">
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GFCHZHEJ7S"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-GFCHZHEJ7S');
-</script>
-
-<script>
-(function(){
-  var t = null;
-  try{ t = localStorage.getItem('jde-tema'); }catch(e){}
-  if(t !== 'dark' && t !== 'light'){
-    t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  }
-  document.documentElement.setAttribute('data-tema', t);
-})();
-</script>
+<script src="assets/tema.js?v=1"></script>
 
 <script type="application/ld+json">
 {
@@ -118,15 +103,16 @@ gtag('config', 'G-GFCHZHEJ7S');
 <div id="pagina">
 <header class="topo" id="topo"><div class="wrap">
   <a class="marca" href="#" aria-label="JDE Tecnologia, início"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M15 12 37 25" fill="none" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round"/><path d="M15 44 37 31" fill="none" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"/><circle cx="10" cy="10" r="6" fill="#60A5FA"/><circle cx="10" cy="46" r="6" fill="#8B5CF6"/><circle cx="44" cy="28" r="8" fill="#3B82F6"/></svg><span><span class="nome">JDE</span><span class="desc"><i>_</i>TECNOLOGIA</span></span></a>
-  <nav aria-label="Principal"><a href="#vaptpet">VaptPet</a><a href="#comecar">30 dias grátis</a><a href="#consultoria">Consultoria</a><a href="#redes">Redes sociais</a></nav>
+  <nav id="menu" aria-label="Principal"><a href="#vaptpet">VaptPet</a><a href="#comecar">30 dias grátis</a><a href="#consultoria">Consultoria</a><a href="#redes">Redes sociais</a><button type="button" class="tema-m" data-tema-troca>Trocar tema claro e escuro</button></nav>
   <button class="tema" id="tema" type="button" aria-label="Alternar tema claro e escuro"><svg class="sol" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><svg class="lua" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button>
   <button class="btn btn-p" data-abrir-form type="button">Contato</button>
+  <button class="abre-menu" id="abre-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="m1" d="M4 8h16M4 16h16"/><path class="m2" d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div></header>
 <main>
 
 <!-- ABERTURA -->
 <style>
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center;padding-block:clamp(36px,4vw,64px) clamp(56px,6vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center;padding-block:clamp(36px,4vw,64px) clamp(56px,6vw,96px)}
 .hero h1{font-size:var(--t-h1)}
 /* botões da abertura: símbolo à esquerda, seta à direita (sai e volta), luz que segue o ponteiro */
 @property --ang{syntax:"<angle>";inherits:false;initial-value:200deg}
@@ -138,14 +124,16 @@ gtag('config', 'G-GFCHZHEJ7S');
 .bx .ir svg{position:absolute;left:8px;top:8px;transition:translate .45s var(--curva)}
 .bx .ir svg+svg{translate:-34px 34px}.bx:hover .ir svg{translate:34px -34px}.bx:hover .ir svg+svg{translate:none}
 .bx .ir.dn svg+svg{translate:0 -36px}.bx:hover .ir.dn svg{translate:0 36px}.bx:hover .ir.dn svg+svg{translate:none}
-.bx1,.bx1:hover{--luz:rgba(255,214,170,.95);color:#0D1A24;background:linear-gradient(135deg,#FF8A68,#FF6B4A 45%,#FF5C46);box-shadow:0 16px 34px -14px rgba(255,92,66,.75),inset 0 1px 1px rgba(255,255,255,.6),inset 0 -10px 18px -12px rgba(150,30,10,.45)}
-.bx1 .ir{background:#0D1A24;color:#fff}.bx1:hover .ir{background:#fff;color:#0D1A24}
-.bx1 .luz{position:absolute;inset:0 auto 0 0;width:26%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);translate:-140% 0;animation:brilha 5.5s ease-in-out 1.5s infinite;pointer-events:none}
 .bx2,.bx2:hover{--luz:rgba(96,165,250,.34);color:var(--tinta);background:linear-gradient(135deg,var(--peca),var(--alt));box-shadow:0 16px 34px -18px rgba(59,80,220,.55)}
 .bx2::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang),var(--fio) 0 36%,#60A5FA 48%,#2563EB 55%,#8B5CF6 64%,var(--fio) 76%);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:volta 6s linear infinite;pointer-events:none}
 .bx2 .ir{background:rgba(59,130,246,.15);color:var(--link)}.bx2:hover .ir{background:linear-gradient(135deg,#2563EB,#7C4DF0);color:#fff}
 .bx3,.bx3:hover{--luz:rgba(147,197,253,.75);color:#fff;background:linear-gradient(135deg,#2563EB,#3B4FE0 55%,#6D3FE0);box-shadow:0 16px 34px -14px rgba(70,70,225,.75),inset 0 1px 1px rgba(255,255,255,.45)}.bx3::after{opacity:.3}.bx3:hover::after{opacity:.6}
 .bx3 .ir{background:rgba(255,255,255,.18)}.bx3:hover .ir{background:#fff;color:#1E3A8A}
+.bx .mv{font:700 1.14em/1 NunitoMarca,sans-serif;letter-spacing:-.01em;margin-left:-6px}.bx .mv b{font-weight:900}.bx .mk img{display:block}
+/*a*/
+.bxa,.bxa:hover{--luz:rgba(18,187,206,.75);color:#fff;background:linear-gradient(120deg,#0F2942,#1B4565 60%,#17607A);box-shadow:0 16px 34px -14px rgba(15,41,66,.8),inset 0 1px 1px rgba(255,255,255,.3)}
+.bxa::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang),rgba(255,255,255,.2) 0 36%,#12BBCE 48%,#fff 55%,#FF6B4A 64%,rgba(255,255,255,.2) 76%);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:volta 5s linear infinite;pointer-events:none}
+.bxa .ir{background:#FF6B4A;color:#0D1A24}.bxa:hover .ir{background:#fff}
 @media(min-width:901px){.hero .acoes{gap:10px}.hero .bx{gap:10px;padding:0 9px 0 13px}.hero .bx .ir{margin-left:3px}}
 @media(max-width:520px){.bx{justify-content:flex-start;min-height:60px}.bx .ir{margin-left:auto;width:40px;height:40px}.bx .ir svg{left:10px;top:10px}}.hero .lead{margin-top:24px;max-width:28em}
 .cena{position:relative;width:min(560px,100%);aspect-ratio:560/600;justify-self:end}.cena[hidden]{display:none}
@@ -169,7 +157,7 @@ gtag('config', 'G-GFCHZHEJ7S');
   <div>
     <h1>Criamos o VaptPet, o app que organiza o banho e tosa.</h1>
     <p class="lead">E integramos e modernizamos sistemas de empresas. Um produto próprio e uma consultoria, com a mesma engenharia.</p>
-    <div class="acoes"><a class="btn bx bx1" href="https://vaptpet.com.br/" target="_blank" rel="noopener"><svg class="mk" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11c3 0 6.500 3.500 6.500 6.600 0 2.200-2 2.900-3.900 2.400-1-.3-1.700-.4-2.600-.4s-1.600.1-2.600.4c-1.900.5-3.900-.2-3.900-2.400C5.500 14.500 9 11 12 11Z"/><ellipse cx="5" cy="10.500" rx="2" ry="2.800" transform="rotate(-24 5 10.500)"/><ellipse cx="9.300" cy="5.800" rx="2.100" ry="3"/><ellipse cx="14.700" cy="5.800" rx="2.100" ry="3"/><ellipse cx="19" cy="10.500" rx="2" ry="2.800" transform="rotate(24 19 10.500)"/></svg>Conhecer o VaptPet<span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><i class="luz" aria-hidden="true"></i></a><a class="btn bx bx2" href="#consultoria"><svg class="mk" width="26" height="26" aria-hidden="true"><use href="#jde"/></svg>Ver a consultoria<span class="ir dn" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></div>
+    <div class="acoes"><a class="btn bx bxa" href="https://vaptpet.com.br/" target="_blank" rel="noopener"><span class="mk"><img src="assets/vaptpet.png" alt="" width="42" height="30"></span><span>Conhecer o</span> <span class="mv">Vapt<b>Pet</b></span><span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="btn bx bx2" href="#consultoria"><svg class="mk" width="26" height="26" aria-hidden="true"><use href="#jde"/></svg>Ver a consultoria<span class="ir dn" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></div>
   </div>
 <!--B--><div class="cena c-b" data-cena="b">
     <svg viewBox="0 0 560 600" role="img" aria-label="Ilustração: três camadas de vidro empilhadas e ligadas: dados, integrações e o VaptPet no topo">
@@ -324,7 +312,7 @@ gtag('config', 'G-GFCHZHEJ7S');
 </style>
 <section class="secao fim"><div class="wrap"><h2>Por onde você quer começar?</h2>
   <div class="dois">
-    <div class="vidro"><h3>Pelo seu banho e tosa</h3><p>Veja o VaptPet funcionando e use 30 dias grátis, sem cartão.</p><a class="btn bx bx1" href="https://vaptpet.com.br/" target="_blank" rel="noopener"><svg class="mk" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11c3 0 6.500 3.500 6.500 6.600 0 2.200-2 2.900-3.900 2.400-1-.3-1.700-.4-2.600-.4s-1.600.1-2.600.4c-1.900.5-3.900-.2-3.900-2.400C5.500 14.500 9 11 12 11Z"/><ellipse cx="5" cy="10.500" rx="2" ry="2.800" transform="rotate(-24 5 10.500)"/><ellipse cx="9.300" cy="5.800" rx="2.100" ry="3"/><ellipse cx="14.700" cy="5.800" rx="2.100" ry="3"/><ellipse cx="19" cy="10.500" rx="2" ry="2.800" transform="rotate(24 19 10.500)"/></svg>Conhecer o VaptPet<span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span><i class="luz" aria-hidden="true"></i></a></div>
+    <div class="vidro"><h3>Pelo seu banho e tosa</h3><p>Veja o VaptPet funcionando e use 30 dias grátis, sem cartão.</p><a class="btn bx bxa" href="https://vaptpet.com.br/" target="_blank" rel="noopener"><span class="mk"><img src="assets/vaptpet.png" alt="" width="42" height="30"></span><span>Conhecer o</span> <span class="mv">Vapt<b>Pet</b></span><span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
     <div class="vidro"><h3>Pelo sistema da sua empresa</h3><p>Conte o que está travando. Uma conversa curta mostra por onde começar.</p><button class="btn bx bx3" data-abrir-form type="button"><svg class="mk" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.500a7.500 7.500 0 0 1-11 6.600L4 19.500l1.400-4.700A7.500 7.500 0 1 1 20 11.500Z"/><path d="M9 11.500h.01M12.500 11.500h.01M16 11.500h.01"/></svg>Enviar mensagem<span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></button></div>
   </div>
 </div></section>
@@ -373,6 +361,7 @@ gtag('config', 'G-GFCHZHEJ7S');
     </div></div>
   <div class="fim-l"><div class="wrap">
     <a class="marca" href="#" aria-label="JDE Tecnologia, voltar ao início"><svg aria-hidden="true"><use href="#jde"/></svg><span><span class="nome">JDE</span><span class="desc"><i>_</i>TECNOLOGIA</span></span></a>
+    <nav class="legal" aria-label="Privacidade"><a href="/privacidade/">Política de privacidade</a><button type="button" data-cookies>Preferências de cookies</button></nav>
     <p>© 2026 JDE Tecnologia, Londrina, PR.</p>
   </div></div>
 </footer>
@@ -392,23 +381,27 @@ gtag('config', 'G-GFCHZHEJ7S');
         <div class="hp" aria-hidden="true"><label>Não preencha <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
 
         <div class="form-grupo">
-          <label class="form-label" for="nome">Seu nome</label>
+          <label class="form-label" for="nome">Seu nome <span class="obr">(obrigatório)</span></label>
           <input type="text" id="nome" name="nome" autocomplete="name" maxlength="100" required placeholder="João Silva">
+          <p class="erro-campo" id="erro-nome"></p>
         </div>
         <div class="form-grupo">
-          <label class="form-label" for="email">E-mail</label>
+          <label class="form-label" for="email">E-mail <span class="obr">(obrigatório)</span></label>
           <input type="email" id="email" name="email" autocomplete="email" maxlength="120" required placeholder="joao@empresa.com">
+          <p class="erro-campo" id="erro-email"></p>
         </div>
         <div class="form-grupo">
           <label class="form-label" for="empresa">Empresa</label>
           <input type="text" id="empresa" name="empresa" autocomplete="organization" maxlength="150" placeholder="Nome da sua empresa">
+          <p class="erro-campo" id="erro-empresa"></p>
         </div>
         <div class="form-grupo">
-          <label class="form-label" for="mensagem">Mensagem</label>
+          <label class="form-label" for="mensagem">Mensagem <span class="obr">(obrigatório)</span></label>
           <textarea id="mensagem" name="mensagem" maxlength="2000" required placeholder="O que está travando? Qual o desafio?"></textarea>
+          <p class="erro-campo" id="erro-mensagem"></p>
         </div>
 
-        <p class="form-aviso">Seus dados são usados só para entrarmos em contato. Não compartilhamos com ninguém.</p>
+        <p class="form-aviso">Usamos seus dados só para responder. O envio passa pelo Formspree, nosso fornecedor de formulários. <a href="/privacidade/">Política de privacidade</a></p>
         <div class="form-erro" id="form-erro" role="alert"></div>
         <button class="btn form-enviar" id="btn-enviar" type="submit">Enviar mensagem</button>
       </form>
@@ -423,8 +416,9 @@ gtag('config', 'G-GFCHZHEJ7S');
 </div>
 
 </div>
+<script src="assets/consentimento.js?v=1" defer></script>
 <script src="assets/motion.min.js?v=1" defer></script>
-<script src="assets/site.js?v=3" defer></script>
+<script src="assets/site.js?v=4" defer></script>
 <script src="assets/abertura.js?v=1" defer></script>
 </body>
 </html>
