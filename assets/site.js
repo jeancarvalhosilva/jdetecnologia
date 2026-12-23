@@ -15,7 +15,7 @@
   qs('[data-lead]').forEach(function(a){a.addEventListener('click',function(){try{gtag('event','generate_lead',{method:a.dataset.lead})}catch(e){}})});
 
   /* rodapé: a luz dos cartões acompanha o ponteiro; copiar e-mail */
-  qs('#fale>div,#btn-vp').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')},{passive:true})});
+  qs('#fale>div,#btn-vp,.bx').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')},{passive:true})});
   $('cop').addEventListener('click',function(){var b=this,foi=function(ok){b.classList.toggle('foi',ok);b.setAttribute('aria-label',ok?'E-mail copiado':'Não foi possível copiar');setTimeout(function(){b.classList.remove('foi');b.setAttribute('aria-label','Copiar e-mail')},2200)};
     if(navigator.clipboard)navigator.clipboard.writeText('contato@jdetecnologia.com.br').then(function(){foi(true)},function(){foi(false)});else foi(false)});
 
