@@ -214,13 +214,24 @@ gtag('config', 'G-GFCHZHEJ7S');
 .com>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:30% 50%}
 .com::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,26,36,.88),rgba(13,26,36,.6) 60%,rgba(13,26,36,.25))}
 .com .wrap{position:relative;z-index:1}.com h2{max-width:13em}.com .lead{color:#E3EAEF;margin-top:20px}.com :focus-visible{outline-color:#fff}
-.com .leve{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
-@media(max-width:520px){.com .btn{width:100%}}
+/* botão para o site do VaptPet: vidro, fio de luz nas cores da marca correndo pela borda, luz que segue o ponteiro */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:200deg}
+.btn-vp{--x:20%;--y:0%;position:relative;isolation:isolate;overflow:hidden;gap:12px;padding:0 8px 0 10px;color:#fff;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06) 55%,rgba(255,255,255,.14));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 18px 40px -18px rgba(18,187,206,.65),inset 0 1px 1px rgba(255,255,255,.35)}
+.btn-vp:hover{background:linear-gradient(135deg,rgba(255,255,255,.26),rgba(255,255,255,.1) 55%,rgba(255,255,255,.2))}
+.btn-vp::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ang),rgba(255,255,255,.28) 0 38%,#3FE0EF 50%,#fff 56%,#FF7D60 64%,rgba(255,255,255,.28) 76%);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:volta 5s linear infinite;pointer-events:none}
+.btn-vp::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(150px circle at var(--x) var(--y),rgba(63,224,239,.55),transparent 75%);opacity:.45;transition:opacity .3s}.btn-vp:hover::after{opacity:1}
+@keyframes volta{to{--ang:560deg}}
+.btn-vp .mk{flex:none;margin-left:6px}.btn-vp .mk img{display:block;filter:drop-shadow(0 1px 6px rgba(8,18,26,.55))}
+.btn-vp .ir{position:relative;width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.16);overflow:hidden;flex:none;margin-left:6px;transition:background .3s,color .3s}.btn-vp:hover .ir{background:#fff;color:#0F2942}
+/* a seta sai pelo canto e outra entra no lugar */
+.btn-vp .ir svg{position:absolute;left:8px;top:8px;transition:translate .45s var(--curva)}.btn-vp .ir svg+svg{translate:-34px 34px}
+.btn-vp:hover .ir svg{translate:34px -34px}.btn-vp:hover .ir svg+svg{translate:none}
+@media(max-width:520px){.com .btn{width:100%}.btn-vp{justify-content:space-between}}
 </style>
 <section class="com" id="comecar"><img src="assets/fotos/pata.webp" width="1800" height="1011" loading="lazy" alt=""><div class="wrap">
   <h2>Trabalha com banho e tosa? Use 30 dias grátis, sem cartão.</h2>
   <p class="lead">Quem começa agora garante a condição de lançamento, que vale só para os primeiros clientes.</p>
-  <div class="acoes"><a class="btn pet" data-lead="whatsapp_vaptpet" href="https://wa.me/5543999511143?text=Ol%C3%A1%2C%20JDE%20Tecnologia!%20Vim%20pelo%20site%20da%20JDE%20e%20quero%20ver%20o%20VaptPet%20funcionando%20no%20meu%20banho%20e%20tosa." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#zap"/></svg>Quero ver funcionando</a><a class="btn leve" href="https://vaptpet.com.br/" target="_blank" rel="noopener">Ir para vaptpet.com.br</a></div>
+  <div class="acoes"><a class="btn pet" data-lead="whatsapp_vaptpet" href="https://wa.me/5543999511143?text=Ol%C3%A1%2C%20JDE%20Tecnologia!%20Vim%20pelo%20site%20da%20JDE%20e%20quero%20ver%20o%20VaptPet%20funcionando%20no%20meu%20banho%20e%20tosa." target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#zap"/></svg>Quero ver funcionando</a><a class="btn btn-vp" id="btn-vp" href="https://vaptpet.com.br/" target="_blank" rel="noopener"><span class="mk"><img src="assets/vaptpet.png" alt="" width="42" height="30"></span>Visitar vaptpet.com.br<span class="ir" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
 </div></section>
 
 <!-- CONSULTORIA: a cena mostra uma integração com registro e reenvio -->
@@ -395,7 +406,7 @@ gtag('config', 'G-GFCHZHEJ7S');
 
 </div>
 <script src="assets/motion.min.js?v=1" defer></script>
-<script src="assets/site.js?v=1" defer></script>
+<script src="assets/site.js?v=2" defer></script>
 <script src="assets/abertura.js?v=1" defer></script>
 </body>
 </html>
