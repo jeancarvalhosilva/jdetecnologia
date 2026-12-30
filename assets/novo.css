@@ -69,3 +69,8 @@
 
 /* 6. troca de tema em onda, a partir do botão */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+
+/* 7. "Por onde você quer começar?": botões com a mesma largura e na mesma linha, em qualquer tela */
+.dois>div{display:flex;flex-direction:column}
+.dois .bx{width:100%;margin-top:auto;justify-content:flex-start}.dois .bx .ir{margin-left:auto}
+@media(max-width:360px){.dois>div{padding-inline:14px}.dois .bx{gap:9px}}
