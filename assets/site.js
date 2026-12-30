@@ -126,8 +126,15 @@
   document.querySelectorAll('#tema,[data-tema-troca]').forEach(function(b){
     b.addEventListener('click', function(){
       var novo = raiz.getAttribute('data-tema') === 'dark' ? 'light' : 'dark';
-      raiz.setAttribute('data-tema', novo);
       try{ localStorage.setItem('jde-tema', novo); }catch(e){}
+      var troca = function(){ raiz.setAttribute('data-tema', novo); };
+      if(!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches){ troca(); return; }
+      /* o tema novo se abre em círculo a partir do botão */
+      var r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      var raio = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      document.startViewTransition(troca).ready.then(function(){
+        raiz.animate({clipPath: ['circle(0 at ' + x + 'px ' + y + 'px)', 'circle(' + raio + 'px at ' + x + 'px ' + y + 'px)']}, {duration: 650, easing: 'cubic-bezier(.4,0,.2,1)', pseudoElement: '::view-transition-new(root)'});
+      }).catch(function(){});
     });
   });
 
