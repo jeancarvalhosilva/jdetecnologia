@@ -1,0 +1,71 @@
+/* JDE v5: nós que se conectam, projeto guiado e troca de tema em onda. Usa as variáveis de site.css. */
+
+/* 1. peças soltas viram o símbolo da JDE e o nó maior abre a tela, tudo ligado à rolagem.
+   Sem suporte ou com "reduzir movimento": faixa azul com a frase, parada. */
+.liga-p{position:relative;height:min(600px,86svh);overflow:hidden;background:var(--fundo)}
+.liga-a{position:absolute;inset:0;background:linear-gradient(135deg,#1D43BE,#3B4FE0 55%,#6D3FE0)}
+.liga-a svg{position:absolute;right:-6%;top:50%;width:min(620px,90vw);translate:0 -50%;opacity:.2;overflow:visible}
+.liga-s{display:none}
+.liga h2{position:absolute;left:max(var(--lado),calc(50% - 600px + var(--lado)));right:var(--lado);top:50%;translate:0 -50%;color:#fff;font-size:var(--t-h1)}
+.liga h2 span{display:block}
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.liga{height:270vh;view-timeline:--liga block}
+.liga-p{position:sticky;top:0;height:100svh}
+.liga-s{--tam:58vmin;display:block;position:absolute;left:50%;top:50%;width:var(--tam);height:var(--tam);translate:-50% -50%;overflow:visible}
+.liga-s .pc-s,.liga-s .no,.liga-s .li{animation:linear both;animation-timeline:--liga}
+.liga-s .pc-s{animation-name:junta;animation-range:contain 0% contain 34%;transform-box:fill-box;transform-origin:center}
+@keyframes junta{from{transform:translate(var(--x),var(--y)) rotate(var(--g))}85%{opacity:1}to{transform:none;opacity:0}}
+.liga-s .no{animation-name:nasce;animation-range:contain 22% contain 36%;transform-box:fill-box;transform-origin:center}
+@keyframes nasce{from{scale:0}70%{scale:1.18}to{scale:1}}
+.liga-s .li{stroke-dasharray:1;animation-name:traca;animation-range:contain 33% contain 46%}
+@keyframes traca{from{stroke-dashoffset:1;opacity:0}10%{opacity:1}to{stroke-dashoffset:0}}
+/* o centro do nó azul fica 16/56 do símbolo à direita do meio */
+.liga-a{animation:abre-no linear both;animation-timeline:--liga;animation-range:contain 48% contain 72%}
+@keyframes abre-no{from{clip-path:circle(0 at calc(50% + 16.57vmin) 50%)}25%{clip-path:circle(14vmin at calc(50% + 14vmin) 50%)}to{clip-path:circle(142vmax at 50% 50%)}}
+.liga h2 span{animation:sobe-l linear both;animation-timeline:--liga;animation-range:contain 64% contain 76%}
+.liga h2 span+span{animation-range:contain 74% contain 88%}
+@keyframes sobe-l{from{opacity:0;translate:0 50px}to{opacity:1;translate:0 0}}
+
+/* 2. a cena da integração chega deitada e se levanta */
+.ponte{animation:levanta linear both;animation-timeline:view();animation-range:entry 0% cover 38%;transform-origin:50% 100%}
+@keyframes levanta{from{transform:perspective(1300px) rotateX(16deg) scale(.93)}to{transform:none}}
+}}
+
+/* 3. cada serviço leva ao projeto guiado, com a necessidade já marcada */
+.srv .fio-link{margin-top:6px}.srv .fio-link::after{content:"";position:absolute;inset:0}
+.srv .mini{transition:translate .35s var(--curva),box-shadow .35s}
+.srv .fio-link:focus-visible{outline:0}.srv li:has(.fio-link:focus-visible){outline:3px solid var(--link);outline-offset:4px;border-radius:12px}
+@media(hover:hover){.srv li:hover .mini{translate:0 -5px;box-shadow:0 24px 40px -26px rgba(37,99,235,.7)}.srv li:hover h3{color:var(--link)}}
+
+/* 4. projeto guiado: as escolhas se ligam por fios até a mensagem */
+.proj{background:var(--alt)}
+.proj .cab-p{max-width:720px}.proj .lead{margin-top:16px}
+.rede{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:clamp(56px,8vw,116px);align-items:center;margin-top:clamp(36px,4vw,60px)}
+.rede>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.rede .fr{fill:none;stroke:var(--fraco);stroke-width:2}
+:root{--fraco:#C3D0E6}:root[data-tema=dark]{--fraco:#31436A}
+.rede .ft{fill:none;stroke:url(#fio-g);stroke-width:4.5;stroke-linecap:round}
+.rede .ft.novo{animation:liga-f .7s var(--curva) both}@keyframes liga-f{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.rede .pulso{fill:#fff;stroke:#3B82F6;stroke-width:4}
+.rede .hub{fill:var(--alt);stroke:var(--fraco);stroke-width:3;transition:fill .3s,stroke .3s}.rede .hub.on{fill:#3B82F6;stroke:#3B82F6}
+.rede fieldset{position:relative;border:0;margin:0;padding:0;display:grid;gap:12px}.rede legend{padding:0;margin-bottom:14px;font-weight:700;font-size:var(--t-h3);letter-spacing:-.015em}
+.rede label{position:relative;display:block}
+.rede input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.rede label span{display:flex;align-items:center;min-height:56px;padding:8px 18px;border-radius:var(--r);background:var(--peca);box-shadow:inset 0 0 0 1.5px #8493AB;font-weight:600;line-height:1.3;transition:background .2s,color .2s,box-shadow .2s}
+.rede input:hover+span{box-shadow:inset 0 0 0 2px var(--azul)}
+.rede input:checked+span{background:var(--azul-f);color:#fff;box-shadow:0 14px 28px -16px rgba(37,99,235,.9)}
+.rede .b2 input:checked+span{background:#6D3FE0;box-shadow:0 14px 28px -16px rgba(109,63,224,.9)}
+.rede input:focus-visible+span{outline:3px solid var(--link);outline-offset:3px}
+.carta{position:relative;padding:clamp(22px,2.6vw,32px);border-radius:24px;background:#0F1B3D;color:#fff;box-shadow:0 30px 60px -34px rgba(15,27,61,.8)}
+[data-tema=dark] .carta{background:#18285A;box-shadow:inset 0 0 0 1px #3A4F86}
+.carta h3{display:flex;align-items:center;gap:12px}.carta h3 svg{background:#fff;border-radius:10px;padding:5px;width:36px;height:36px}
+.carta .m{margin:16px 0 22px;min-height:7.2em;font-size:var(--t-lead);line-height:1.5;color:#DCE6F8}.carta mark{background:none;color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:#60A5FA;text-decoration-thickness:3px;text-underline-offset:4px}
+.carta .btn{width:100%}.carta .btn+.btn{margin-top:10px;background:none;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}.carta .btn+.btn:hover{background:rgba(255,255,255,.12)}
+.carta small{display:block;margin-top:14px;font-size:var(--t-peq);line-height:1.45;color:#B8C5DA}.carta :focus-visible{outline-color:#93C5FD}
+@media(max-width:900px){.rede{grid-template-columns:minmax(0,1fr);gap:32px}.rede>svg{display:none}.carta .m{min-height:0}}
+
+/* 5. menu mostra a seção em que a pessoa está */
+@media(min-width:981px){.topo nav a{position:relative}.topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:3px;border-radius:3px;background:linear-gradient(90deg,#3B82F6,#8B5CF6);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s var(--curva)}.topo nav a[aria-current]::after{transform:none}}
+
+/* 6. troca de tema em onda, a partir do botão */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
